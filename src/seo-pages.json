@@ -702,17 +702,17 @@
   },
   "/business-development/": {
     "title": "事業開発｜緊QR・アプリ開発・少額短期保険会社設立支援 | ベレネッツ",
-    "description": "ベレネッツと顧客が現場で見つけた課題から生まれた事業をご紹介。緊QR、Wellenetz App Factory／Generic Software、少額短期保険会社設立支援。",
+    "description": "ベレネッツと顧客が現場で見つけた課題から生まれた事業をご紹介。緊QR、Wellenetz App Factory／Generic App、少額短期保険会社設立支援。",
     "image": "/assets/hero.jpg",
     "type": "CollectionPage",
     "service": false
   },
   "/business-development/app-factory/": {
-    "title": "Wellenetz App Factory／Generic Software | ベレネッツ",
+    "title": "Wellenetz App Factory／Generic App | ベレネッツ",
     "description": "ベレネッツの事業と親和性のある分野や、お客様との共同企画から、日々の業務に役立つアプリを開発します。",
-    "image": "/assets/generic-software-logo.png",
+    "image": "/assets/generic-app-logo.png",
     "type": "WebPage",
     "service": true,
-    "image_alt": "Wellenetz App Factory／Generic Software"
+    "image_alt": "Wellenetz App Factory／Generic App"
   }
 }

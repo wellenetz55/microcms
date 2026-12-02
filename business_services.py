@@ -9,7 +9,7 @@ INSURANCE = BUSINESS + 'small-short-term-insurance/'
 SUPPORT = '/marketing/support/'
 ADVISORY = '/marketing/advisory/'
 MARKETING_LINKS = [(SUPPORT, '非広告型マーケティング'), (ADVISORY, '非広告型マーケ顧問')]
-BUSINESS_LINKS = [(KINQR, '緊QR'), (FACTORY, 'Wellenetz App Factory／Generic Software'), (INSURANCE, '少額短期保険会社設立支援')]
+BUSINESS_LINKS = [(KINQR, '緊QR'), (FACTORY, 'Wellenetz App Factory／Generic App'), (INSURANCE, '少額短期保険会社設立支援')]
 LEGACY = {'/marketing/kinqr/': KINQR, '/marketing/small-short-term-insurance/': INSURANCE}
 
 def write_legacy_pages(dist, base):
@@ -39,15 +39,15 @@ def build_business_pages(page, section, sh, eyebrow, button, a):
     page(BUSINESS, '事業開発', section(sh('BUSINESS DEVELOPMENT', '現場の課題から生まれた事業。')
         + service_cards(BUSINESS_LINKS, descriptions)), en='BUSINESS DEVELOPMENT', lead=intro, group='services')
 
-    name = 'Wellenetz App Factory／Generic Software'
+    name = 'Wellenetz App Factory／Generic App'
     crumbs = ('<div class="wrap"><nav class="breadcrumbs" aria-label="パンくず">'
               + a('/', 'HOME') + '<span>/</span>' + a('/services/', '事業内容') + '<span>/</span>'
               + a(BUSINESS, '事業開発') + '<span>/</span><span>' + name + '</span></nav></div>')
     hero = ('<section class="section soft"><div class="wrap split"><div>'
             + eyebrow('APP DEVELOPMENT') + '<h1>現場で見つけた課題を、<br>使えるアプリへ。</h1>'
-            '<p class="lead">Wellenetz App Factory／Generic Software</p></div>'
+            '<p class="lead">Wellenetz App Factory／Generic App</p></div>'
             '<div style="align-self:center;background:white;padding:clamp(20px,4vw,54px)">'
-            '<img src="/assets/generic-software-logo.png" width="2172" height="724" alt="Wellenetz App Factory — Generic Software" style="width:100%;height:auto"></div></div></section>')
+            '<img src="/assets/generic-app-logo.png" width="2172" height="724" alt="Wellenetz App Factory — Generic App" style="width:100%;height:auto"></div></div></section>')
     body = section('<div class="split"><div>' + eyebrow('OUR APPROACH') +
         '<h2>何をアプリにするか。</h2></div><div class="prose">'
         '<p>企業ブランディングを通じて、多くのお客様から「こんなものがあったらいいな」という声を聞きます。私たち自身も、日々の仕事の中でそう感じることがあります。</p>'
