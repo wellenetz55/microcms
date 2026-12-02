@@ -1,5 +1,6 @@
 """Visual explanation of KinQR, based on the supplied ten-page proposal."""
 from html import escape
+from business_services import KINQR
 
 
 def kinqr_content(hero, section, sh, eyebrow, button, steps, tiles, related):
@@ -29,7 +30,7 @@ def kinqr_content(hero, section, sh, eyebrow, button, steps, tiles, related):
       </div>
       <p class="mk-qr-status" aria-live="polite" data-qr-status>平時の情報提供を表示しています。</p>
     </div>'''
-    content = hero('/marketing/kinqr/', '03', 'DIGITAL SERVICE', '緊急時情報管理サービス「緊QR」',
+    content = hero(KINQR, '01', 'DIGITAL SERVICE', '緊急時情報管理サービス「緊QR」',
         'いつものQRが、<br><em>避難情報の入り口に。</em>',
         '平時は施設や街の情報を。緊急時は避難情報を。<br>貼り替えずに案内先を変えられる、可変QRコードの仕組みです。', visual, 'mk-kinqr')
 
@@ -84,4 +85,4 @@ def kinqr_content(hero, section, sh, eyebrow, button, steps, tiles, related):
     content += section('<div class="kq-consult"><div>' + eyebrow('SERVICE & SUPPORT') + '''
       <h2>「どこに設置できるか」から、<br>一緒に考えます。</h2><p>提案・見積、現場調査、設置計画、QR媒体の制作・設置、運用支援まで。ベレネッツが窓口となり、技術開発側と連携して導入を支援します。</p></div>'''
       + button('/inquiry/general/', '緊QRの導入について相談する', 'light') + '</div>', 'dark')
-    return content + related('/marketing/kinqr/')
+    return content + related(KINQR)

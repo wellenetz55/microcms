@@ -30,22 +30,37 @@
     "group": "services"
   },
   {
+    "path": "/business-development/",
+    "title": "事業開発",
+    "group": "services"
+  },
+  {
+    "path": "/business-development/app-factory/",
+    "title": "Wellenetz App Factory／Generic Software",
+    "group": ""
+  },
+  {
     "path": "/marketing/",
     "title": "マーケティング事業",
+    "group": "services"
+  },
+  {
+    "path": "/marketing/advisory/",
+    "title": "非広告型マーケ顧問",
     "group": ""
   },
   {
     "path": "/marketing/support/",
-    "title": "マーケティング支援",
+    "title": "非広告型マーケティング",
     "group": ""
   },
   {
-    "path": "/marketing/small-short-term-insurance/",
-    "title": "少額短期保険事業参入支援",
+    "path": "/business-development/small-short-term-insurance/",
+    "title": "少額短期保険会社設立支援",
     "group": ""
   },
   {
-    "path": "/marketing/kinqr/",
+    "path": "/business-development/kinqr/",
     "title": "緊急時情報管理サービス「緊QR」",
     "group": ""
   },
@@ -331,28 +346,33 @@
   },
   {
     "path": "/inquiry/",
-    "title": "まだ言葉にならない課題も、<br>お聞かせください。",
+    "title": "一般お問い合わせ",
     "group": "CONTACT"
   },
   {
     "path": "/inquiry/general/",
-    "title": "総合お問い合わせ",
-    "group": "CONTACT / GENERAL"
+    "title": "一般お問い合わせ",
+    "group": "CONTACT"
   },
   {
     "path": "/inquiry/interview_requests/",
     "title": "メディアのお問い合わせ",
-    "group": "CONTACT / INTERVIEW REQUESTS"
+    "group": "CONTACT"
   },
   {
     "path": "/inquiry/instructor_requests/",
     "title": "講師ご依頼",
-    "group": "CONTACT / INSTRUCTOR REQUESTS"
+    "group": "CONTACT"
   },
   {
     "path": "/inquiry/jv/",
     "title": "協業・提携のご相談",
-    "group": "CONTACT / JV"
+    "group": "CONTACT"
+  },
+  {
+    "path": "/inquiry/reason-ai/",
+    "title": "選ばれる理由を探る無料相談",
+    "group": "CONTACT / REASON AI"
   },
   {
     "path": "/news/",

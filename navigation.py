@@ -1,10 +1,13 @@
 """Shared desktop disclosures and mobile navigation hierarchy."""
 from html import escape as E
+from business_services import BUSINESS, BUSINESS_LINKS, MARKETING_LINKS
+
 NAV = [
  ('/services/', '事業内容', 'OUR SERVICES', [
   ('/branding/', 'ブランディング', [('/branding/forbidden/','禁断のブランディング'),('/branding/jitan/','時短ブランディング'),('/branding/reason-ai/','選ばれる理由AI')]),
-  ('/marketing/', 'マーケティング', [('/marketing/support/','マーケティング支援'),('/marketing/small-short-term-insurance/','事業開発｜少額短期保険事業参入支援'),('/marketing/kinqr/','デジタルサービス｜緊QR')]),
+  ('/marketing/', 'マーケティング', MARKETING_LINKS),
   ('/creative/', 'クリエイティブ制作', []),
+  (BUSINESS, '事業開発', BUSINESS_LINKS),
  ], [('/wellenetz-menu/','課題からサービスを探す'),('/branding/approrach/','プロジェクトの進め方')]),
  ('/overview/what_we_do/', '私たちの強み', 'WHY WELLENETZ', [
   ('/overview/what_we_do/','私たちの強み',[]),
@@ -34,7 +37,8 @@ def desktop_navigation(path):
     out='<ul class="nav-root">'
     for i,(url,title,en,groups,extras) in enumerate(NAV):
         out+=f'<li class="nav-item" data-nav-item><div class="nav-top">'+link(url,title,path,'nav-top-link')+f'<button class="nav-disclosure" type="button" aria-label="{title}の下層メニュー" aria-expanded="false" aria-controls="nav-panel-{i}"><span aria-hidden="true">⌄</span></button></div>'
-        out+=f'<div class="nav-panel" id="nav-panel-{i}" hidden><div class="nav-panel-inner"><div class="nav-panel-intro"><span>{en}</span><p>{title}</p>'+link(url,title+'一覧へ',path,'nav-overview')+'</div><div class="nav-panel-content"><div class="nav-groups">'+groups_html(groups,path)+'</div>'
+        columns = ' style="grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr))"' if url == '/services/' else ''
+        out+=f'<div class="nav-panel" id="nav-panel-{i}" hidden><div class="nav-panel-inner"><div class="nav-panel-intro"><span>{en}</span><p>{title}</p>'+link(url,title+'一覧へ',path,'nav-overview')+f'</div><div class="nav-panel-content"><div class="nav-groups"{columns}>'+groups_html(groups,path)+'</div>'
         if extras:out+='<div class="nav-extras">'+''.join(link(u,t,path) for u,t in extras)+'</div>'
         out+='</div></div></div></li>'
     return out+'</ul>'

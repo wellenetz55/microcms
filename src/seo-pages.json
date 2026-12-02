@@ -7,8 +7,8 @@
     "service": false
   },
   "/services/": {
-    "title": "事業内容｜ブランディング・マーケティング・制作 | ベレネッツ",
-    "description": "ベレネッツの3事業をご紹介。ブランディングで価値を見つけ、マーケティングで顧客との接点を設計し、クリエイティブで行動につなげます。課題や目的に合った支援をお探しいただけます。",
+    "title": "事業内容 | ベレネッツ",
+    "description": "ベレネッツの4事業をご紹介します。ブランディング、マーケティング、クリエイティブ制作、事業開発から目的に合う支援やサービスを探せます。",
     "image": "/assets/hero.jpg",
     "type": "CollectionPage",
     "service": false
@@ -42,29 +42,15 @@
     "service": true
   },
   "/marketing/": {
-    "title": "マーケティング事業｜支援・事業開発・緊QR | ベレネッツ",
-    "description": "ベレネッツのマーケティング事業をご紹介。マーケティング支援、少額短期保険事業への参入支援、デジタルサービス「緊QR」の3領域で、企業の価値が届く接点を設計します。",
+    "title": "マーケティング事業 | ベレネッツ",
+    "description": "非広告型マーケティングと非広告型マーケ顧問。顧客との接点づくりから、自社での企画・改善までを支援します。",
     "image": "/assets/hero.jpg",
     "type": "CollectionPage",
     "service": false
   },
   "/marketing/support/": {
-    "title": "マーケティング支援｜顧客に価値が届く接点設計 | ベレネッツ",
-    "description": "認知から比較・検討、問い合わせまで、顧客との接点を設計するベレネッツのマーケティング支援。顧客の行動やニーズを捉え、戦略と施策をつなぎます。",
-    "image": "/assets/hero.jpg",
-    "type": "WebPage",
-    "service": true
-  },
-  "/marketing/small-short-term-insurance/": {
-    "title": "少額短期保険事業参入支援 | ベレネッツ",
-    "description": "少額短期保険事業への参入を検討する企業へ。ベレネッツとリイマジンが、事業構想から準備・立ち上げまでの流れと、それぞれの専門性を活かした支援をご紹介します。",
-    "image": "/assets/hero.jpg",
-    "type": "WebPage",
-    "service": true
-  },
-  "/marketing/kinqr/": {
-    "title": "緊QR（DynQ）｜緊急時情報管理サービス | ベレネッツ",
-    "description": "平時と緊急時で、必要な情報を届け分ける「緊QR（DynQ）」。ベレネッツが提供する緊急時情報管理サービスの仕組み、活用イメージ、導入までの流れをご紹介します。",
+    "title": "非広告型マーケティング｜マーケティング支援 | ベレネッツ",
+    "description": "WEB、コンテンツ、動画、SNSで顧客との接点を設計し、顧客自らが興味を持ち相談したくなる仕組みをつくります。",
     "image": "/assets/hero.jpg",
     "type": "WebPage",
     "service": true
@@ -692,5 +678,41 @@
     "image": "/assets/hero.jpg",
     "type": "ContactPage",
     "service": false
+  },
+  "/business-development/small-short-term-insurance/": {
+    "title": "少額短期保険会社設立支援｜事業開発 | ベレネッツ",
+    "description": "少額短期保険事業への参入を検討する企業へ。ベレネッツとリイマジンが、事業構想から準備・立ち上げまでの流れと、それぞれの専門性を活かした支援をご紹介します。",
+    "image": "/assets/hero.jpg",
+    "type": "WebPage",
+    "service": true
+  },
+  "/business-development/kinqr/": {
+    "title": "緊QR（DynQ）｜緊急時情報管理サービス | ベレネッツ",
+    "description": "平時と緊急時で、必要な情報を届け分ける「緊QR（DynQ）」。ベレネッツが提供する緊急時情報管理サービスの仕組み、活用イメージ、導入までの流れをご紹介します。",
+    "image": "/assets/hero.jpg",
+    "type": "WebPage",
+    "service": true
+  },
+  "/marketing/advisory/": {
+    "title": "非広告型マーケ顧問 | ベレネッツ",
+    "description": "自社でマーケティングに取り組む企業のための顧問サービス。顧客理解、施策の優先順位、実行後の改善を一緒に考えます。",
+    "image": "/assets/hero.jpg",
+    "type": "WebPage",
+    "service": true
+  },
+  "/business-development/": {
+    "title": "事業開発｜緊QR・アプリ開発・少額短期保険会社設立支援 | ベレネッツ",
+    "description": "ベレネッツと顧客が現場で見つけた課題から生まれた事業をご紹介。緊QR、Wellenetz App Factory／Generic Software、少額短期保険会社設立支援。",
+    "image": "/assets/hero.jpg",
+    "type": "CollectionPage",
+    "service": false
+  },
+  "/business-development/app-factory/": {
+    "title": "Wellenetz App Factory／Generic Software | ベレネッツ",
+    "description": "ベレネッツの事業と親和性のある分野や、お客様との共同企画から、日々の業務に役立つアプリを開発します。",
+    "image": "/assets/generic-software-logo.png",
+    "type": "WebPage",
+    "service": true,
+    "image_alt": "Wellenetz App Factory／Generic Software"
   }
 }

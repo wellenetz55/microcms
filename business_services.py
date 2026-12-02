@@ -1,0 +1,61 @@
+"""Service directory and legacy routes for the December 2026 reorganization."""
+from html import escape
+import json
+
+BUSINESS = '/business-development/'
+KINQR = BUSINESS + 'kinqr/'
+FACTORY = BUSINESS + 'app-factory/'
+INSURANCE = BUSINESS + 'small-short-term-insurance/'
+SUPPORT = '/marketing/support/'
+ADVISORY = '/marketing/advisory/'
+MARKETING_LINKS = [(SUPPORT, '非広告型マーケティング'), (ADVISORY, '非広告型マーケ顧問')]
+BUSINESS_LINKS = [(KINQR, '緊QR'), (FACTORY, 'Wellenetz App Factory／Generic Software'), (INSURANCE, '少額短期保険会社設立支援')]
+LEGACY = {'/marketing/kinqr/': KINQR, '/marketing/small-short-term-insurance/': INSURANCE}
+
+def write_legacy_pages(dist, base):
+    # These also work on static hosts until the Apache redirects are activated.
+    for old, new in LEGACY.items():
+        directory = dist / old.strip('/')
+        directory.mkdir(parents=True, exist_ok=True)
+        (directory / 'index.html').write_text(
+            '<!doctype html><html lang="ja"><head><meta charset="utf-8">'
+            '<meta name="robots" content="noindex,follow"><title>サービスページの移転 | ベレネッツ</title>'
+            f'<link rel="canonical" href="{escape(base + new)}">'
+            f'<script>location.replace({json.dumps(new)} + location.search + location.hash)</script>'
+            f'<meta http-equiv="refresh" content="0;url={new}"></head><body>'
+            f'<p>サービスページを移転しました。<a href="{new}">新しい紹介ページへ</a></p></body></html>')
+
+def service_cards(links, descriptions):
+    return '<div class="grid%d">' % len(links) + ''.join(
+        f'<a class="card" href="{url}"><h3>{name}</h3><p>{description}</p><span class="text-link">詳しく見る</span></a>'
+        for (url, name), description in zip(links, descriptions)) + '</div>'
+
+def build_business_pages(page, section, sh, eyebrow, button, a):
+    descriptions = [
+        '施設に貼った同じQRコードから、普段は施設案内を、災害時には避難情報を届けます。',
+        'ベレネッツの事業で培った知見や、お客様との共同企画から、現場で使えるアプリを開発します。',
+        '本業の顧客が抱えるリスクを捉え、保険事業の構想から専門会社との設立準備までを支援します。']
+    intro = '顧客や現場の課題を起点に、自社でサービスを開発し、パートナーと新しい事業を立ち上げます。'
+    page(BUSINESS, '事業開発', section(sh('BUSINESS DEVELOPMENT', '現場の課題から生まれた事業。')
+        + service_cards(BUSINESS_LINKS, descriptions)), en='BUSINESS DEVELOPMENT', lead=intro, group='services')
+
+    name = 'Wellenetz App Factory／Generic Software'
+    crumbs = ('<div class="wrap"><nav class="breadcrumbs" aria-label="パンくず">'
+              + a('/', 'HOME') + '<span>/</span>' + a('/services/', '事業内容') + '<span>/</span>'
+              + a(BUSINESS, '事業開発') + '<span>/</span><span>' + name + '</span></nav></div>')
+    hero = ('<section class="section soft"><div class="wrap split"><div>'
+            + eyebrow('APP DEVELOPMENT') + '<h1>現場で見つけた課題を、<br>使えるアプリへ。</h1>'
+            '<p class="lead">Wellenetz App Factory／Generic Software</p></div>'
+            '<div style="align-self:center;background:white;padding:clamp(20px,4vw,54px)">'
+            '<img src="/assets/generic-software-logo.png" width="2172" height="724" alt="Wellenetz App Factory — Generic Software" style="width:100%;height:auto"></div></div></section>')
+    body = section('<div class="split"><div>' + eyebrow('OUR APPROACH') +
+        '<h2>何をアプリにするか。</h2></div><div class="prose">'
+        '<p>企業ブランディングを通じて、多くのお客様から「こんなものがあったらいいな」という声を聞きます。私たち自身も、日々の仕事の中でそう感じることがあります。</p>'
+        '<p>お客様の「あったらいいな」と、ベレネッツの「あったらいいな」。その両方から開発テーマを選び、アプリとして形にしていきます。</p></div></div>', id='approach')
+    examples = section(sh('IN DEVELOPMENT', '開発テーマの例') +
+        '<div class="grid3"><div><h3>作業前後の記録カメラ</h3><p>作業前と作業後の写真を案件ごとに整理し、変化をお客様に伝える報告書づくりに役立てるアプリを企画しています。</p></div>'
+        '<div><h3>動画用テレプロンプター</h3><p>話す内容を画面で確認しながら撮影できるように。商品やサービスを、自分の言葉で紹介したい方の動画制作を支える開発テーマです。</p></div>'
+        '<div><h3>Deck Remote</h3><p>商談やセミナーで、パソコンから離れていても手元のiPhoneでPowerPointのスライドを送れます。聞き手の顔を見ながら、自分のペースで説明するためのプレゼン用リモコンです。</p></div></div>', 'soft', id='development-themes')
+    page(FACTORY, name, crumbs + hero + body + examples +
+         section(button('/inquiry/jv/', '共同開発・協業について相談する', 'orange') + a(BUSINESS, '事業開発の一覧へ', 'text-link')),
+         lead=descriptions[1], hero=False)

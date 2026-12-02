@@ -88,7 +88,13 @@ class PipelineTests(unittest.TestCase):
             self.assertNotIn('確認用プレビュー',reason)
             self.assertIn('GTM-KTW89Q',reason)
             # A news refresh must retain the illustrated KinQR page and its isolated CSS.
-            kinqr=(site/'marketing/kinqr/index.html').read_text()
+            kinqr=(site/'business-development/kinqr/index.html').read_text()
+            for slug in ('kinqr','small-short-term-insurance'):
+                destination = '/business-development/'+slug+'/'
+                legacy = (site/'marketing'/slug/'index.html').read_text()
+                self.assertIn('content="0;url='+destination+'"', legacy)
+                self.assertIn('https://www.wellenetz.co.jp'+destination, legacy)
+                self.assertIn('location.search + location.hash', legacy)
             for anchor in ('how-to-use','management','signage'):
                 self.assertIn('id="'+anchor+'"',kinqr)
             for image in ('kinqr-normal-map.png','kinqr-emergency-map.png','kinqr-scan.jpg',
@@ -102,7 +108,7 @@ class PipelineTests(unittest.TestCase):
             from static_guard import verify
             baseline=pipeline.ROOT/'cms/static-baseline.json'
             verify(site,baseline)  # This build contains different CMS articles than the baseline.
-            for relative in ('overview/index.html','marketing/kinqr/index.html','assets/site.css'):
+            for relative in ('overview/index.html','business-development/kinqr/index.html','assets/site.css'):
                 target=site/relative; original=target.read_bytes()
                 target.write_bytes(original+b' unexpected regression')
                 with self.assertRaisesRegex(ValueError,'Static protection stopped'):

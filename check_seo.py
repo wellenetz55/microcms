@@ -55,7 +55,7 @@ for mode in ('dist','dist-production'):
         assert len(soup.select('h1'))==1,path
     ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
     urls=[x.text for x in ET.parse(dist/'sitemap.xml').findall('s:url/s:loc',ns)]
-    assert len(urls)==len(set(urls))==96 and set(urls)==expected
+    assert len(urls)==len(set(urls))==len(expected) and set(urls)==expected
     robots=(dist/'robots.txt').read_text()
     assert ('Disallow: /' not in robots)==production
     assert ('Sitemap: '+base+'/sitemap.xml' in robots)==production
