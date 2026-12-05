@@ -52,8 +52,9 @@ def build_business_pages(page, section, sh, eyebrow, button, a):
         '<h2>何をアプリにするか。</h2></div><div class="prose">'
         '<p>企業ブランディングを通じて、多くのお客様から「こんなものがあったらいいな」という声を聞きます。私たち自身も、日々の仕事の中でそう感じることがあります。</p>'
         '<p>お客様の「あったらいいな」と、ベレネッツの「あったらいいな」。その両方から開発テーマを選び、アプリとして形にしていきます。</p></div></div>', id='approach')
-    positioning = section('<div class="split"><div>' + eyebrow('WHY WELLENETZ') +
-        '<h2>なぜ、ブランディング会社が<br>アプリを開発するのか。</h2></div><div class="prose">'
+    positioning = section('<div class="split"><div style="container-type:inline-size">' + eyebrow('WHY WELLENETZ') +
+        '<h2 style="font-size:min(clamp(30px,3.4vw,48px),7.5cqi)">なぜ、'
+        '<span style="display:inline-block">ブランディング会社が</span><br>アプリを開発するのか。</h2></div><div class="prose">'
         '<p>「似たアプリはすでにある」。そんなとき、私たちが考えるのは「今あるアプリでは、誰が、どんな場面で困っているのか」です。'
         '競合がいる市場で、お客様が自社を選ぶ理由を見つける。企業ブランディングで培ってきたこの力を、アプリの企画にも生かしています。</p>'
         '<p>たとえば「写真を撮りたい」という要望も、現場の担当者にとっては「作業前後の写真を並べて、何が変わったかをお客様に説明したい」という仕事の一部です。'
