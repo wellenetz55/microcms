@@ -179,7 +179,7 @@
     "assets/reason-ai/online-meeting.jpg": "d18efc9e21156cd2349a797470d4c27cb50f158508db286c59cf33a5f97e0c46",
     "assets/reason-ai-attribution-v1.js": "489677493f89aa71547a03e1b6b01d5c92a843dd0319922d82c3d761dacbc106",
     "ads/reason-ai/diagnosis/index.html": "48cc9438de6762716791a70003ab3a29977c9da2102b8477e6a3f88e4ea3c722",
-    "ads/reason-ai/longest-customer/index.html": "47106d7148687dd346a40b79e4263bc044edc0dd10074a1f62f4709a5e5f30a4",
+    "ads/reason-ai/longest-customer/index.html": "cfaa4f4ddd0e197c42686b973bb0a33f9c97f6f921b4762224cced704f7e8e3c",
     "ads/reason-ai/longest-customer/order-book.webp": "ae67448a560c69b89c980eda3244a3eb33c14d866aadf14d77969edc4d7ae98f",
     "ads/reason-ai/longest-customer/logo.png": "fefbec23838630734f0bf35cc28b68720dbcd7878bf3e6c53ffd42613ad0e098",
     "business-development/index.html": "22a2e2e59d2094d9d2b8ebce0d956dc495231a070f4b756dcfc442e966f75ee9",
@@ -188,6 +188,10 @@
     "business-development/small-short-term-insurance/index.html": "9cee0fcf23e51f3c6454b99068d6662af8a4e200a429bf9e4f5acf1efb106adf",
     "business-development/app-factory/index.html": "a63811040516ef513fd0dcf2d5024c55a8606e9f985a01e9ae4362d528509677",
     "marketing/advisory/index.html": "2a62e85329678a76b599104ddba5f9a0c37ec906efe6995afd9144770241179a",
-    "assets/generic-app-logo.png": "31f2f6a323d47e44750e10a05e097bb66bfb51cbfed81b7bcf10806db3bc8224"
+    "assets/generic-app-logo.png": "31f2f6a323d47e44750e10a05e097bb66bfb51cbfed81b7bcf10806db3bc8224",
+    "ads/reason-ai/longest-customer/assets/landscape.jpg": "d3f49c5a6c45321161e58bedfe187b4e6238bc24e63d2cf92c7f090c7226cfed",
+    "ads/reason-ai/longest-customer/assets/portrait.jpg": "ff1a6f4eadbca02c1748bc81cc8019655ba48acd4c06adce59e3d812efdecceb",
+    "ads/reason-ai/longest-customer/assets/landscape.mp4": "35c254635268dd3a64c9c830d094e469b831fb2baa5098dcc39ac26ab4ff8226",
+    "ads/reason-ai/longest-customer/assets/portrait.mp4": "9568ebe5c1afff89407a497c386d135c8c5cfc6b250e802e6b9ace2fd72eab28"
   }
 }
