@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "review": "Review the two expert-led branding pages and their official service marks.",
+  "review": "Review only the branding overview program selector.",
   "files": {
     "404/index.html": "2ae3fa4648602a833aa8ff8e778f147c70bd1243ecbaa6e45cdf336eaaa743e9",
     "404.html": "2ae3fa4648602a833aa8ff8e778f147c70bd1243ecbaa6e45cdf336eaaa743e9",
@@ -66,7 +66,7 @@
     "branding/attracting_branding/index.html": "79a4e6675b3e67bde65f945d7a4a1a9bee9f185360a38cb4c8cd58b0c7bff0fc",
     "branding/branding_for_venture_Investment/index.html": "73d1c57cabeac0a7f3ec25d9e581c9140b6287f050d9fd84dfaa54148af5c6ed",
     "branding/forbidden/index.html": "569326ee20d3c8c1edd72011736dc191edddc541a39b61b02a0377f75e900959",
-    "branding/index.html": "5cee6e93420d83052573dfad88cc40f8580d87f2205d9829891c915ff9f66c30",
+    "branding/index.html": "540f722a218880e22dbcb2ab13c0bb0c13f3652c2bdf1f2568f6852e1231108f",
     "branding/jitan/index.html": "35a6fafd2237e00a90dc904ccc4a5bd15afb20d40107116b8ad81d4931b04cf4",
     "branding/reason-ai/index.html": "7247e4a70ba079be0243939fca4a97abde668253ba8ad9f86ccc86ffdd562843",
     "branding/recruitment_branding/index.html": "20b095e62e506e61583ef8fbc3afa50bf1ed620f9cd169bfeabaf6eb775aed65",
