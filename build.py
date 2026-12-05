@@ -38,6 +38,8 @@ def page(path,title,body,en='',lead='',group='',hero=True,cta=True):
   html=html.replace('</head>', '<style>#inquiry-category{padding:0;border:0;margin:0 0 2rem;min-inline-size:0}#inquiry-category legend{font-weight:700;margin-bottom:.75rem}.inquiry-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:.6rem}.inquiry-choice{display:flex;align-items:center;gap:.7rem;min-height:52px;padding:.65rem .9rem;border:1px solid var(--line);cursor:pointer;font-weight:600}.inquiry-choice:has(:checked){border-color:var(--ink);background:var(--soft)}.inquiry-choice:focus-within{outline:2px solid var(--ink);outline-offset:2px}.inquiry-choice input{width:1.1rem;height:1.1rem;margin:0;accent-color:var(--ink);flex:none}</style></head>')
  if path=='/':
   html=html.replace('</head>', '<style>#track-record .stat-value{letter-spacing:.04em}</style></head>')
+ if path in ('/branding/forbidden/', '/branding/jitan/'):
+  html=html.replace('</head>', '<style>'+(SRC/'branding-details.css').read_text()+'</style></head>')
  if path==KINQR:
   version=hashlib.sha256((DIST/'assets/kinqr.css').read_bytes()).hexdigest()[:12]
   shutil.copy2(DIST/'assets/kinqr.css',DIST/f'assets/kinqr.{version}.css')
@@ -120,14 +122,13 @@ def article(p):
 def branch_nav(items,path):return '<nav class="wrap subnav" aria-label="関連ページ">'+''.join(f'<a href="{u}"'+(' aria-current="page"' if path==u else '')+f'>{t}</a>' for u,t in items)+'</nav>'
 service_nav=[('/services/','すべての事業'),('/branding/','ブランディング'),('/marketing/','マーケティング'),('/creative/','クリエイティブ制作'),(BUSINESS,'事業開発'),('/branding/approrach/','取り組み方')]
 company_nav=[('/overview/','会社概要'),('/overview/what_we_do/','私たちの強み'),('/overview/message/','代表メッセージ'),('/overview/history/','沿革'),('/overview/access/','アクセス')]
-from branding_pages import PROGRAMS, program_cards, build_branding_pages
-programs=PROGRAMS
+from branding_pages import program_cards, build_branding_pages
 page('/services/','価値を見つけ、<br>成長につなげる。',section(sh('OUR SERVICES','ベレネッツの4つの事業。')+cards(services,columns=2))+section(sh('BRANDING PROGRAMS','課題に合わせた、3つの支援。')+program_cards(),'soft')+section(sh('YOUR CHALLENGE','解決したい課題から探す。')+cards([('/wellenetz-menu/','CHALLENGE','経営課題別アプローチ','認知・価格競争・集客・採用。貴社の悩みから支援を探せます。'),('/branding/approrach/','PROJECT FLOW','プロジェクトの進め方','現状分析からコンセプト設計、戦略策定、実行・改善まで。'),('/overview/proposal/','FIRST STEP','ご提案までの流れ','現状をお聞きし、課題の整理からご提案します。')])),en='OUR SERVICES',lead='ブランディング、マーケティング、クリエイティブ制作、事業開発。')
 trust=[('T','Transparency','透明性','見えなかった価値やプロセスを、見える形に。'),('R','Remarkability','衝撃性','顧客の認識に、新しい発見を生み出す。'),('U','Uniqueness','独自性','他社では代えられない、選ぶ理由を明らかに。'),('S','Significance','必然性','顧客にとって、なぜ必要なのかを伝える。'),('T','Tale','物語性','価値の背景を、人の心に届くストーリーへ。')]
 trusthtml='<div class="services">'+''.join(f'<div class="service-row"><span class="num" style="font-size:36px">{c}</span><div><span class="en">{en}</span><h3>{jp}</h3></div><p>{d}</p></div>' for c,en,jp,d in trust)+'</div>'
 build_branding_pages(page, section, sh, eyebrow, button, a, branch_nav(service_nav,'/branding/'), trusthtml)
-for path,en,title,intro,body,external in [('/branding/forbidden/','FORBIDDEN BRANDING','禁断のブランディング®','貴社に眠る価値を発見し、ブランドを再構築する。',[('隠れている価値を、発見する。','技術、実績、現場の工夫。社内では当たり前になっていることの中に、顧客にとって大切な価値が隠れているかもしれません。T.R.U.S.T.理論を用い、企業・製品・サービスを捉え直します。'),('認知から、行動までを設計。','発見した価値をブランドのコンセプトへ。ターゲット層に認知され、行動につながる戦略の構築・実行まで支援します。')],'https://corporate-branding.jp/forbidden_branding/'),('/branding/jitan/','JITAN BRANDING','時短ブランディング®','顧客の思い込みを変え、価値が伝わる状態へ。',[('顧客の思い込み・誤認識に向き合う。','企業・商品・サービス自体は変えずに、顧客が持つ思い込みや誤認識に働きかけます。本来の価値が伝わることを妨げている認識を特定し、顧客からの見え方を変えていきます。'),('必要な変化に、集中する。','ブランド全体の再構築ではなく、認識を変える戦略に焦点を当てることで、取り組みのプロセスを短縮。顧客との関係を強める接点をつくります。')],'https://corporate-branding.jp/jitan_branding/')]:
- page(path,title,section('<div class="split"><div class="statement">'+intro+'</div><div class="prose">'+''.join('<h2>'+h+'</h2><p>'+t+'</p>' for h,t in body)+button(external,'公式サービスサイトを見る')+'</div></div>')+section(sh('RELATED PROGRAMS','関連する支援。')+program_cards([p for p in programs if p[0] != path]),'soft'),en=en,lead=intro,group='services')
+from branding_details import build_detail_pages
+build_detail_pages(page)
 build_business_pages(page, section, sh, eyebrow, button, a)
 from marketing_pages import build_marketing_pages
 build_marketing_pages(page, section, sh, eyebrow, button, a, cases, casecard)

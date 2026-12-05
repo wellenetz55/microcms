@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "review": "Add the registered company name between the logo and Tokyo office in the shared footer.",
+  "review": "Review the two expert-led branding pages and their official service marks.",
   "files": {
     "404/index.html": "2ae3fa4648602a833aa8ff8e778f147c70bd1243ecbaa6e45cdf336eaaa743e9",
     "404.html": "2ae3fa4648602a833aa8ff8e778f147c70bd1243ecbaa6e45cdf336eaaa743e9",
@@ -65,9 +65,9 @@
     "branding/approrach/index.html": "0cb75faa2e7b7cea6d4dbf9c78b28a0bc92e1bf7c19e6a632a0f1fbb3763d0fe",
     "branding/attracting_branding/index.html": "79a4e6675b3e67bde65f945d7a4a1a9bee9f185360a38cb4c8cd58b0c7bff0fc",
     "branding/branding_for_venture_Investment/index.html": "73d1c57cabeac0a7f3ec25d9e581c9140b6287f050d9fd84dfaa54148af5c6ed",
-    "branding/forbidden/index.html": "a4fb591dde97271ab181e541b55044938162c48b21e2000d6b15a0a449ab625e",
+    "branding/forbidden/index.html": "569326ee20d3c8c1edd72011736dc191edddc541a39b61b02a0377f75e900959",
     "branding/index.html": "5cee6e93420d83052573dfad88cc40f8580d87f2205d9829891c915ff9f66c30",
-    "branding/jitan/index.html": "f5832929cd453909e4f4318f31e128087adfce36b40d838a0bc0b7f9f4bee19f",
+    "branding/jitan/index.html": "35a6fafd2237e00a90dc904ccc4a5bd15afb20d40107116b8ad81d4931b04cf4",
     "branding/reason-ai/index.html": "7247e4a70ba079be0243939fca4a97abde668253ba8ad9f86ccc86ffdd562843",
     "branding/recruitment_branding/index.html": "20b095e62e506e61583ef8fbc3afa50bf1ed620f9cd169bfeabaf6eb775aed65",
     "branding/sns_branding/index.html": "443eb8186826cc48b8851b60625ffc051378ce4e896955801105c2007f5f0eb9",
@@ -192,6 +192,8 @@
     "ads/reason-ai/longest-customer/assets/landscape.jpg": "d3f49c5a6c45321161e58bedfe187b4e6238bc24e63d2cf92c7f090c7226cfed",
     "ads/reason-ai/longest-customer/assets/portrait.jpg": "ff1a6f4eadbca02c1748bc81cc8019655ba48acd4c06adce59e3d812efdecceb",
     "ads/reason-ai/longest-customer/assets/landscape.mp4": "35c254635268dd3a64c9c830d094e469b831fb2baa5098dcc39ac26ab4ff8226",
-    "ads/reason-ai/longest-customer/assets/portrait.mp4": "9568ebe5c1afff89407a497c386d135c8c5cfc6b250e802e6b9ace2fd72eab28"
+    "ads/reason-ai/longest-customer/assets/portrait.mp4": "9568ebe5c1afff89407a497c386d135c8c5cfc6b250e802e6b9ace2fd72eab28",
+    "assets/forbidden-branding-mark.png": "a82863401f7da3ecc39690408ebc038e2a1e85d006b09b56936fa9da46c21e88",
+    "assets/jitan-branding-mark.png": "9c65a36df73306487735f192c0592819714f0bd1f7b64c5b5fc4a094ede94356"
   }
 }
