@@ -52,10 +52,18 @@ def build_business_pages(page, section, sh, eyebrow, button, a):
         '<h2>何をアプリにするか。</h2></div><div class="prose">'
         '<p>企業ブランディングを通じて、多くのお客様から「こんなものがあったらいいな」という声を聞きます。私たち自身も、日々の仕事の中でそう感じることがあります。</p>'
         '<p>お客様の「あったらいいな」と、ベレネッツの「あったらいいな」。その両方から開発テーマを選び、アプリとして形にしていきます。</p></div></div>', id='approach')
+    positioning = section('<div class="split"><div>' + eyebrow('WHY WELLENETZ') +
+        '<h2>なぜ、ブランディング会社が<br>アプリを開発するのか。</h2></div><div class="prose">'
+        '<p>「似たアプリはすでにある」。そんなとき、私たちが考えるのは「今あるアプリでは、誰が、どんな場面で困っているのか」です。'
+        '競合がいる市場で、お客様が自社を選ぶ理由を見つける。企業ブランディングで培ってきたこの力を、アプリの企画にも生かしています。</p>'
+        '<p>たとえば「写真を撮りたい」という要望も、現場の担当者にとっては「作業前後の写真を並べて、何が変わったかをお客様に説明したい」という仕事の一部です。'
+        '使う人と場面が見えると、撮影から報告まで、どこを使いやすくすべきかが見えてきます。</p>'
+        '<p>大きな市場の中にある、こうした小さな需要を見つけるのがベレネッツの得意分野です。'
+        '特定の仕事をする人に「これがいちばん使いやすい」と感じてもらえること。そこに、先行するアプリがあっても選ばれる理由をつくります。</p></div></div>', id='why-wellenetz')
     examples = section(sh('IN DEVELOPMENT', '開発テーマの例') +
         '<div class="grid3"><div><h3>作業前後の記録カメラ</h3><p>作業前と作業後の写真を案件ごとに整理し、変化をお客様に伝える報告書づくりに役立てるアプリを企画しています。</p></div>'
         '<div><h3>動画用テレプロンプター</h3><p>話す内容を画面で確認しながら撮影できるように。商品やサービスを、自分の言葉で紹介したい方の動画制作を支える開発テーマです。</p></div>'
         '<div><h3>Deck Remote</h3><p>商談やセミナーで、パソコンから離れていても手元のiPhoneでPowerPointのスライドを送れます。聞き手の顔を見ながら、自分のペースで説明するためのプレゼン用リモコンです。</p></div></div>', 'soft', id='development-themes')
-    page(FACTORY, name, crumbs + hero + body + examples +
+    page(FACTORY, name, crumbs + hero + body + positioning + examples +
          section(button('/inquiry/jv/', '共同開発・協業について相談する', 'orange') + a(BUSINESS, '事業開発の一覧へ', 'text-link')),
          lead=descriptions[1], hero=False)
