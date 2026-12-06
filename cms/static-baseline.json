@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "review": "Expand only the Kinqr and insurance overview descriptions.",
+  "review": "Lead the insurance support page with the group subsidiary opportunity.",
   "files": {
     "404/index.html": "2ae3fa4648602a833aa8ff8e778f147c70bd1243ecbaa6e45cdf336eaaa743e9",
     "404.html": "2ae3fa4648602a833aa8ff8e778f147c70bd1243ecbaa6e45cdf336eaaa743e9",
@@ -185,7 +185,7 @@
     "business-development/index.html": "ff3ff01a19ac758bef7cce611fd84eb7dc8e53dc439234a7f48142ac81e27a87",
     "assets/generic-software-logo.png": "31f2f6a323d47e44750e10a05e097bb66bfb51cbfed81b7bcf10806db3bc8224",
     "business-development/kinqr/index.html": "a4025aa80676a6f06fb1d478181aec22e39a1ef72a93ef1954cac1d5ea2b0b44",
-    "business-development/small-short-term-insurance/index.html": "9cee0fcf23e51f3c6454b99068d6662af8a4e200a429bf9e4f5acf1efb106adf",
+    "business-development/small-short-term-insurance/index.html": "d6d3611b04df0b18fc0d251955fb155b0c0d42f18c1a304edc1695aaa8954c73",
     "business-development/app-factory/index.html": "a31f4b564332e0f920122a7a0e2888002e1eebb4d160df0f8282002db2c642ba",
     "marketing/advisory/index.html": "2a62e85329678a76b599104ddba5f9a0c37ec906efe6995afd9144770241179a",
     "assets/generic-app-logo.png": "31f2f6a323d47e44750e10a05e097bb66bfb51cbfed81b7bcf10806db3bc8224",
