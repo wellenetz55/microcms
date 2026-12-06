@@ -33,7 +33,10 @@ def service_cards(links, descriptions):
 def build_business_pages(page, section, sh, eyebrow, button, a):
     descriptions = [
         '施設に貼った同じQRコードから、普段は施設案内を、災害時には避難情報を届けます。',
-        'ベレネッツの事業で培った知見や、お客様との共同企画から、現場で使えるアプリを開発します。',
+        '<strong lang="en">Better Apps. Fairer Prices.</strong><br>'
+        'もっと使いやすく。もっと合理的な価格で。<br>'
+        '世界の人気アプリに寄せられた不満や要望を分析し、ユニバーサルデザインとAI開発で操作性を磨きます。'
+        '価格は、同等の利用価値を持つ人気アプリの半額程度を目安にします。',
         '本業の顧客が抱えるリスクを捉え、保険事業の構想から専門会社との設立準備までを支援します。']
     intro = '顧客や現場の課題を起点に、自社でサービスを開発し、パートナーと新しい事業を立ち上げます。'
     page(BUSINESS, '事業開発', section(sh('BUSINESS DEVELOPMENT', '現場の課題から生まれた事業。')
@@ -83,4 +86,4 @@ def build_business_pages(page, section, sh, eyebrow, button, a):
         '<div><h3>Deck Remote</h3><p>商談やセミナーで、パソコンから離れていても手元のiPhoneでPowerPointのスライドを送れます。聞き手の顔を見ながら、自分のペースで説明するためのプレゼン用リモコンです。</p></div></div>', 'soft', id='development-themes')
     page(FACTORY, name, crumbs + hero + concept + body + positioning + examples +
          section(button('/inquiry/jv/', '共同開発・協業について相談する', 'orange') + a(BUSINESS, '事業開発の一覧へ', 'text-link')),
-         lead=descriptions[1], hero=False)
+         lead='ベレネッツの事業で培った知見や、お客様との共同企画から、現場で使えるアプリを開発します。', hero=False)
