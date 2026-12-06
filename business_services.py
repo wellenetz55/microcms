@@ -32,12 +32,16 @@ def service_cards(links, descriptions):
 
 def build_business_pages(page, section, sh, eyebrow, button, a):
     descriptions = [
-        '施設に貼った同じQRコードから、普段は施設案内を、災害時には避難情報を届けます。',
+        '<strong>いつもの施設案内が、災害時には避難案内に。</strong><br>'
+        '公共施設や観光地に設置したQRコードを読み取ると、普段は館内案内や観光情報を確認できます。'
+        '災害時はコードを貼り替えずに案内先を切り替え、土地に不慣れな来訪者にも避難先までの経路を示します。',
         '<strong lang="en">Better Apps. Fairer Prices.</strong><br>'
         'もっと使いやすく。もっと合理的な価格で。<br>'
         '世界の人気アプリに寄せられた不満や要望を分析し、ユニバーサルデザインとAI開発で操作性を磨きます。'
         '価格は、同等の利用価値を持つ人気アプリの半額程度を目安にします。',
-        '本業の顧客が抱えるリスクを捉え、保険事業の構想から専門会社との設立準備までを支援します。']
+        '<strong>本業で知ったお客様の悩みを、新しい保険に。</strong><br>'
+        '「今の保険ではカバーしきれない」というお客様の声を手がかりに、ベレネッツが貴社と事業コンセプトを設計します。'
+        '保険会社設立の専門会社と連携し、保険商品の設計から登録申請、運営体制づくりまでを支援します。']
     intro = '顧客や現場の課題を起点に、自社でサービスを開発し、パートナーと新しい事業を立ち上げます。'
     page(BUSINESS, '事業開発', section(sh('BUSINESS DEVELOPMENT', '現場の課題から生まれた事業。')
         + service_cards(BUSINESS_LINKS, descriptions)), en='BUSINESS DEVELOPMENT', lead=intro, group='services')
