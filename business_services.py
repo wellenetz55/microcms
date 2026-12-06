@@ -44,10 +44,26 @@ def build_business_pages(page, section, sh, eyebrow, button, a):
               + a('/', 'HOME') + '<span>/</span>' + a('/services/', '事業内容') + '<span>/</span>'
               + a(BUSINESS, '事業開発') + '<span>/</span><span>' + name + '</span></nav></div>')
     hero = ('<section class="section soft"><div class="wrap split"><div>'
-            + eyebrow('APP DEVELOPMENT') + '<h1>現場で見つけた課題を、<br>使えるアプリへ。</h1>'
-            '<p class="lead">Wellenetz App Factory／Generic App</p></div>'
+            + eyebrow('Wellenetz App Factory／Generic App') +
+            '<h1 lang="en" style="font-size:clamp(38px,5.3vw,78px);line-height:1.08;letter-spacing:-.04em;margin:.35em 0">'
+            '<span style="display:inline-block">Better Apps.</span> <span style="display:inline-block">Fairer Prices.</span></h1>'
+            '<p class="lead" style="font-weight:700"><span style="display:inline-block">もっと使いやすく。</span>'
+            '<span style="display:inline-block">もっと合理的な価格で。</span></p></div>'
             '<div style="align-self:center;background:white;padding:clamp(20px,4vw,54px)">'
             '<img src="/assets/generic-app-logo.png" width="2172" height="724" alt="Wellenetz App Factory — Generic App" style="width:100%;height:auto"></div></div></section>')
+    concept = section('<div class="split"><div>' + eyebrow('BRAND CONCEPT') +
+        '<h2>Generic Appが<br>大切にすること。</h2></div><div class="prose">'
+        '<p>Generic Appは、Wellenetz App Factoryが開発するアプリの統一ブランドです。'
+        '世界中で使われている人気アプリのレビューから、不満や改善要望を分析します。'
+        '多くの人がどの操作で迷い、何に手間をかけているのか。そこから設計を始めます。</p>'
+        '<h3>迷わず使える操作を設計する</h3>'
+        '<p>年齢や操作経験にかかわらず使いやすいよう、ユニバーサルデザインの考え方を取り入れます。'
+        'たとえば、次に何を押すかがひと目で分かる配置や、色だけに頼らない表示。'
+        'AIを活用して試作と改善を重ね、日々使う機能の品質と操作性を磨きます。</p>'
+        '<h3>使う人が納得できる価格を考える</h3>'
+        '<p>価格はアプリごとに設定します。基本の目安は、<strong>同等の利用価値を持つ人気の競合アプリの半額程度</strong>です。'
+        '毎日安心して使える品質、迷わず操作できる使いやすさ、その価値に見合う価格。この3つをともに満たすアプリを目指します。</p>'
+        '</div></div>', id='brand-concept')
     body = section('<div class="split"><div>' + eyebrow('OUR APPROACH') +
         '<h2>何をアプリにするか。</h2></div><div class="prose">'
         '<p>企業ブランディングを通じて、多くのお客様から「こんなものがあったらいいな」という声を聞きます。私たち自身も、日々の仕事の中でそう感じることがあります。</p>'
@@ -65,6 +81,6 @@ def build_business_pages(page, section, sh, eyebrow, button, a):
         '<div class="grid3"><div><h3>作業前後の記録カメラ</h3><p>作業前と作業後の写真を案件ごとに整理し、変化をお客様に伝える報告書づくりに役立てるアプリを企画しています。</p></div>'
         '<div><h3>動画用テレプロンプター</h3><p>話す内容を画面で確認しながら撮影できるように。商品やサービスを、自分の言葉で紹介したい方の動画制作を支える開発テーマです。</p></div>'
         '<div><h3>Deck Remote</h3><p>商談やセミナーで、パソコンから離れていても手元のiPhoneでPowerPointのスライドを送れます。聞き手の顔を見ながら、自分のペースで説明するためのプレゼン用リモコンです。</p></div></div>', 'soft', id='development-themes')
-    page(FACTORY, name, crumbs + hero + body + positioning + examples +
+    page(FACTORY, name, crumbs + hero + concept + body + positioning + examples +
          section(button('/inquiry/jv/', '共同開発・協業について相談する', 'orange') + a(BUSINESS, '事業開発の一覧へ', 'text-link')),
          lead=descriptions[1], hero=False)
