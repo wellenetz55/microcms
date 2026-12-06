@@ -72,7 +72,7 @@ def build_marketing_pages(page, section, sh, eyebrow, button, a, cases, casecard
         '貴社グループに、<br><em>少額短期保険会社</em>を。',
         '保険代理店が担うのは、保険契約の締結の代理や媒介です。'
         '少額短期保険業の登録を受けた子会社なら、本業で見えてきたお客様のリスクに合わせて保険を設計し、自ら引き受けることができます。'
-        '<br><small>全国の登録業者は122者（2026年10月20日時点）。'
+        '<br><small>登録されている少額短期保険会社は全国122社（2026年10月20日時点）。'
         '<a href="https://www.fsa.go.jp/menkyo/menkyoj/shougaku.html" style="text-decoration:underline">出典：金融庁「少額短期保険業者登録一覧」</a></small>',
         visual,'mk-business')
     content+=section('<div class="mk-section-intro"><div>'+eyebrow('BRAND FIRST')+'<h2>貴社の保険が、<br>選ばれる理由をつくる。</h2></div><p>お客様が困ったとき、どんな補償があれば役に立てるか。ベレネッツは、貴社が本業で築いた顧客との関係や業界の知見をもとに、誰のための保険か、なぜ貴社が手がけるのかを明確にします。その構想を、設立支援の専門会社とともに具体化します。</p></div><div class="mk-priority"><div><span>01 / DISCOVER</span><h3>顧客と自社を知る</h3><p>顧客インサイト、強み、業界の課題を整理。</p></div><div><span>02 / DEFINE</span><h3>選ばれる理由をつくる</h3><p>価値提案、差別化、事業コンセプトを設計。</p></div><div><span>03 / DEVELOP</span><h3>事業を具体化する</h3><p>ブランドを軸に、保険商品・制度・会社設立へ。</p></div></div>',id='overview')
