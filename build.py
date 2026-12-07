@@ -135,7 +135,43 @@ build_business_pages(page, section, sh, eyebrow, button, a)
 from marketing_pages import build_marketing_pages
 build_marketing_pages(page, section, sh, eyebrow, button, a, cases, casecard)
 page('/creative/','伝わる戦略を、<br>動き出す体験に。',branch_nav(service_nav,'/creative/')+section('<div class="split"><div>'+eyebrow('CREATIVE')+'<h2>目標から逆算する、<br>クリエイティブ。</h2></div><div><p>ブランドの本質的な価値を、デザインと言葉に。一貫した表現で、顧客の理解と次の行動を支えます。</p><p>WEBサイト、動画、営業資料、ロゴ、各種デザイン。ブランディングとマーケティングを理解した社内チームが、戦略から制作までつなぎます。</p></div></div>')+section(sh('WHAT WE CREATE','価値を届ける、さまざまな接点。')+'<div class="grid2">'+''.join('<div class="card">'+eyebrow(en)+'<h3>'+t+'</h3><p>'+d+'</p></div>' for en,t,d in [('WEB / DIGITAL','WEBサイト・LP','企業サイト、オウンドメディア、ランディングページ。利用者の目的に合わせて設計します。'),('MOVIE / CONTENT','動画・コンテンツ','文章だけでは伝えきれない価値やストーリーを、映像とコンテンツで伝えます。'),('VISUAL IDENTITY','ロゴ・ブランドデザイン','ロゴ、色、文字、イメージを通じて、ブランドの個性を一貫した形にします。'),('BRAND MANAGEMENT','ガイドライン・運用支援','表現の基準を明文化し、社内外でブランドの一貫性を保つ運用を支援します。')])+'</div>','soft')+section(sh('DESIGN SERVICES','ロゴ制作の専門サービス。')+'<div class="grid2">'+card('https://logo.jp/','ONLINE','logo.jp','オンラインでのロゴ制作サービス。')+card('https://logomark.jp/','CONSULTATION','logomark.jp','打ち合わせを通じて進めるロゴ制作サービス。')+'</div>'),en='CREATIVE',lead='ブランドの理解を土台に、目標達成のためのデザインを制作します。',group='services')
-page('/overview/what_we_do/','貴社に強みはある。<br>伝わっていないだけ。',branch_nav(company_nav,'/overview/what_we_do/')+section('<div class="split"><div class="statement">「うちの強みは何か」<br>社内で答えが、<br>揃いますか。</div><div><p>技術力、実績、社風、現場の対応力。社内で「当たり前」になっているものほど言葉にされず、競合と同じ説明になってしまいます。</p><p>私たちはその「隠れた価値」を発掘し、顧客が選ぶ理由へと言葉にします。感覚ではなく理論にもとづくため、社内の説明や合意形成にも使えます。25年以上の経験知と生成AIを組み合わせ、実行まで支援します。</p></div></div>')+section(sh('FROM STORY TO ACTION','脚本づくりから、上演まで。')+cards(services,columns=2),'soft')+track_record()+section(sh('WHY WELLENETZ','ベレネッツが選ばれる、3つの理由。')+'<div class="flow"><div><span class="num">01</span><h3>感覚ではなく、理論で進める</h3><p>T.R.U.S.T.理論にもとづくので、判断の根拠を社内で説明できる。</p></div><div><span class="num">02</span><h3>つくって終わりにしない</h3><p>ブランドの脚本から、WEB構築・運用までを社内でつなぐ。</p></div><div><span class="num">03</span><h3>型に当てはめない</h3><p>5つの要素すべてではなく、貴社に合うものを見極めて組み合わせる。</p></div></div><div class="actions">'+button('/overview/proposal/','ご提案までの流れ')+'</div>'),en='WHY WELLENETZ',lead='商品も技術も変えずに、顧客からの見え方を変える。それがベレネッツの仕事です。')
+strengths = branch_nav(company_nav, '/overview/what_we_do/')
+strengths += section(
+    '<div class="split"><div class="statement">「うちの強みは何か」<br>社内で答えが、<br>揃いますか。</div>'
+    '<div><p>営業は「対応力」、技術部は「品質」、経営者は「長年の実績」と答える。どれも本当なのに、提案書に並べると競合とよく似た会社に見えてしまう。お客様は、どこを決め手にすればよいでしょうか。</p>'
+    '<p>たとえば「対応力があります」と話す代わりに、「図面を受け取った段階で加工が難しい箇所を見つけ、設計担当者と一緒に修正します」と伝えたらどうでしょう。お客様は、自分が試作をやり直す手間まで想像できます。</p>'
+    '<p>ベレネッツは、こうした現場のひと手間を掘り起こし、「誰が、どんな場面で助かるのか」を貴社と一緒に言葉にします。その言葉が、営業にも経営にも使える「選ばれる理由」になります。</p></div></div>'
+)
+strengths += track_record()
+strengths += section(
+    sh('WHY WELLENETZ', 'ベレネッツが選ばれる、3つの理由。')
+    + '<div class="flow"><div><span class="num">01</span><h3>感覚ではなく、理論で進める</h3>'
+    '<p>ベレネッツ独自のT.R.U.S.T.理論では、透明性・衝撃性・独自性・必然性・物語性の5つの視点で価値を読み解きます。たとえば品質を訴えるなら、完成品だけでは見えない検査工程を示す。なぜその伝え方を選ぶのか、担当者が社内で説明できます。</p></div>'
+    '<div><span class="num">02</span><h3>つくって終わりにしない</h3>'
+    '<p>「誰に、何を、どんな根拠で伝えるか」をまとめたものが、ブランドの脚本です。営業が商談で最初に聞く質問、提案書に載せる事例、WEBで最初に見せる情報まで、同じ脚本から組み立てます。戦略を考えたチームが制作・運用までつなぎます。</p></div>'
+    '<div><span class="num">03</span><h3>型に当てはめない</h3>'
+    '<p>同じ「価格で比較される」という悩みでも、強みが社内で見つかっていない会社と、お客様に以前の印象が残っている会社では、着手点が違います。貴社の商談やお客様の声を手がかりに、必要な視点と施策を絞ります。</p></div></div>'
+    + '<div class="actions">' + a('/branding/#trust', '独自メソッドの5つの視点を見る', 'text-link') + '</div>'
+)
+strengths += section(
+    sh('CASE STUDIES', '選ばれる理由が変わると、商談はどう変わるか。')
+    + '<div class="grid2">'
+    + card('/case_study/ex03/', '建材製造メーカー F社', '値引きの話が続く商談を変えたい。',
+           '安値での提案を求められていたF社。価格以外にお客様が得ている価値を4つ掘り起こし、営業トークを組み直しました。商談の話題は「いくらか」から「なぜF社を選ぶのか」へと変わりました。', '建材メーカーの支援事例を読む')
+    + card('/case_study/ex04/', 'コンサルティング会社 G社', '専門性を、初回の商談より前に伝えたい。',
+           'サービスの違いを伝えにくかったG社は、得意分野の知見を無料で読める資料にまとめました。見込み客が相談前に専門性を確かめられるようになり、その分野に関心を持つ企業が集まるようになりました。', 'コンサルティング会社の支援事例を読む')
+    + '</div>', 'soft'
+)
+strengths += section(
+    '<div class="split"><div>' + eyebrow('FIRST MEETING') + '<h2>最近の商談をひとつ、<br>聞かせてください。</h2></div>'
+    '<div><p>「長く取引してくれるお客様に、なぜうちを選んだのか聞けていない」「提案の最後に、いつも価格の話に戻る」。最初のご相談は、そんな具体的な場面から始められます。</p>'
+    '<p>初回面談で事業の状況と目標を伺い、どこから手をつけるか、進め方・概算費用・スケジュールをご提案します。ご提案までは無料です。</p>'
+    + '<div class="actions">' + button('/inquiry/general/', '自社のブランディングを相談する', 'orange')
+    + a('/overview/proposal/', 'ご提案までの流れを見る', 'text-link') + '</div></div></div>'
+)
+strengths += section(sh('FROM STORY TO ACTION', '脚本づくりから、上演まで。') + cards(services, columns=2), 'soft')
+page('/overview/what_we_do/', '貴社に強みはある。<br>伝わっていないだけ。', strengths,
+     en='WHY WELLENETZ', lead='商品も技術も変えずに、顧客からの見え方を変える。それがベレネッツの仕事です。')
 page('/overview/proposal/','まず、貴社を知ることから。',section('<div class="split"><div>'+eyebrow('OUR PROPOSAL')+'<h2>ご提案まで、無料です。</h2></div><div><p>決まった営業資料をお見せするのではなく、貴社の現状を分析したうえで、ご提案をつくります。課題やご希望の進め方を、まずはお聞かせください。</p><p>ご提案をご覧いただいてから、実施するかをご判断いただけます。</p></div></div><div class="flow"><div><span class="num">01 / HEARING</span><h3>初回面談</h3><p>対面またはオンラインで、事業・課題・目標をヒアリング。</p></div><div><span class="num">02 / PROPOSAL</span><h3>分析と初期提案</h3><p>現状を整理し、進め方・概算見積・スケジュールをご提示。</p></div><div><span class="num">03 / DECISION</span><h3>ご検討・ご判断</h3><p>内容に納得いただいてから、プロジェクトを開始します。</p></div></div>')+section('<div class="split"><div>'+eyebrow('PROJECT FLOW')+'<h2>ご提案の、その先へ。</h2></div><div><p>プロジェクト開始後は、現状分析、コンセプト設計、戦略策定、浸透策・制作、運用・PDCAへ。一貫したフローで実行と改善までつなぎます。</p><div class="actions">'+button('/branding/approrach/#project-flow','プロジェクトフローを見る')+'</div></div></div>','soft'),en='PROPOSAL',lead='貴社の課題を整理し、オーダーメイドのご提案へ。')
 from project_flow import build_project_flow
 build_project_flow(page, section, sh, eyebrow, button)
