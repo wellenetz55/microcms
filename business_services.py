@@ -10,6 +10,11 @@ SUPPORT = '/marketing/support/'
 ADVISORY = '/marketing/advisory/'
 MARKETING_LINKS = [(SUPPORT, '非広告型マーケティング'), (ADVISORY, '非広告型マーケ顧問')]
 BUSINESS_LINKS = [(KINQR, '緊QR'), (FACTORY, 'Wellenetz App Factory／Generic App'), (INSURANCE, '少額短期保険会社設立支援')]
+BUSINESS_MENU_LINKS = [
+    (KINQR, 'QRで施設・避難案内'),
+    (FACTORY, '自社アプリの企画・開発'),
+    (INSURANCE, '保険子会社の設立支援'),
+]
 LEGACY = {'/marketing/kinqr/': KINQR, '/marketing/small-short-term-insurance/': INSURANCE}
 
 def write_legacy_pages(dist, base):
@@ -25,10 +30,14 @@ def write_legacy_pages(dist, base):
             f'<meta http-equiv="refresh" content="0;url={new}"></head><body>'
             f'<p>サービスページを移転しました。<a href="{new}">新しい紹介ページへ</a></p></body></html>')
 
-def service_cards(links, descriptions):
-    return '<div class="grid%d">' % len(links) + ''.join(
-        f'<a class="card" href="{url}"><h3>{name}</h3><p>{description}</p><span class="text-link">詳しく見る</span></a>'
-        for (url, name), description in zip(links, descriptions)) + '</div>'
+def service_cards(links, descriptions, service_names=None):
+    cards = []
+    for (url, heading), description in zip(links, descriptions):
+        subtitle = f'<small>{escape(service_names[url])}</small>' if service_names else ''
+        cards.append(
+            f'<a class="card" href="{url}"><h3>{escape(heading)}</h3>{subtitle}'
+            f'<p>{description}</p><span class="text-link">詳しく見る</span></a>')
+    return '<div class="grid%d">' % len(links) + ''.join(cards) + '</div>'
 
 def build_business_pages(page, section, sh, eyebrow, button, a):
     descriptions = [
@@ -45,7 +54,7 @@ def build_business_pages(page, section, sh, eyebrow, button, a):
         'ベレネッツが貴社と事業の構想を練り、専門会社とともに商品設計・登録申請・運営体制づくりを支援します。']
     intro = '顧客や現場の課題を起点に、自社でサービスを開発し、パートナーと新しい事業を立ち上げます。'
     page(BUSINESS, '事業開発', section(sh('BUSINESS DEVELOPMENT', '現場の課題から生まれた事業。')
-        + service_cards(BUSINESS_LINKS, descriptions)), en='BUSINESS DEVELOPMENT', lead=intro, group='services')
+        + service_cards(BUSINESS_MENU_LINKS, descriptions, dict(BUSINESS_LINKS))), en='BUSINESS DEVELOPMENT', lead=intro, group='services')
 
     name = 'Wellenetz App Factory／Generic App'
     crumbs = ('<div class="wrap"><nav class="breadcrumbs" aria-label="パンくず">'
