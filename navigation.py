@@ -1,6 +1,6 @@
 """Shared desktop disclosures and mobile navigation hierarchy."""
 from html import escape as E
-from business_services import BUSINESS, BUSINESS_LINKS, MARKETING_LINKS
+from business_services import BUSINESS, FACTORY, INSURANCE, KINQR, MARKETING_LINKS
 
 NAV = [
  ('/news/', 'ニュース', 'NEWS', [
@@ -10,7 +10,11 @@ NAV = [
   ('/branding/', 'ブランディング', [('/branding/forbidden/','禁断のブランディング'),('/branding/jitan/','時短ブランディング'),('/branding/reason-ai/','選ばれる理由AI')]),
   ('/marketing/', 'マーケティング', MARKETING_LINKS),
   ('/creative/', 'クリエイティブ制作', []),
-  (BUSINESS, '事業開発', BUSINESS_LINKS),
+  (BUSINESS, '事業開発', [
+   (KINQR, 'QRで施設・避難案内'),
+   (FACTORY, '自社アプリの企画・開発'),
+   (INSURANCE, '保険子会社の設立支援'),
+  ]),
  ], [('/wellenetz-menu/','課題からサービスを探す'),('/branding/approrach/','プロジェクトの進め方')]),
  ('/overview/', '会社情報', 'COMPANY', [
   ('/overview/','会社概要',[]),('/overview/message/','代表メッセージ',[]),('/overview/history/','沿革',[]),('/overview/access/','拠点・アクセス',[]),
