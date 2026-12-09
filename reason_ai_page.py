@@ -9,6 +9,7 @@ def render_consultation_page(source):
     import re
 
     page = (source / "reason-ai-lp.html").read_text()
+    page = page.replace("<strong>提供：ベレネッツ</strong>", "<strong>提供：株式会社ベレネッツ</strong>", 1)
     style, header = (source / "reason-ai-consultation-hero.html").read_text().split("<!-- hero -->")
     page, count = re.subn(r'<header class="hero">.*?</header>', lambda _: header.strip(), page, flags=re.S)
     if count != 1:
