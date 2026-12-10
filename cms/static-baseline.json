@@ -128,7 +128,7 @@
     "cookie-policy/index.html": "2dc7b48c8263ff41a819cb668a3ccf138475f36464c4cf12ce6b1ba584bef6c4",
     "creative/index.html": "929d873eb8748f17bed4608f6c3532792d0d780d52366d95423ab19054db1bc9",
     "handle_personal_data/index.html": "0c28c81582e625f54facaa4e2b1a851b3912958374fa7e9109be82cb7d03fd7b",
-    "index.html": "e8c9e7205137ef99a1467d27d196966d9b75bdccd806d2621bde3b3f61355d5a",
+    "index.html": "6b1ecb2318ae755f2600ce4d5ec28c3dadd8cbe3513a011d475e58859335c5b7",
     "inquiry/general/index.html": "3a959c14568eeda73e6c736d514d531ab2a9b7060363382da6fb1bb66adc5c96",
     "inquiry/index.html": "6be723994770327cd838ec6e1101bb805b5c6d7406b6c94fe3accd9de0206aa7",
     "inquiry/instructor_requests/index.html": "15c282ac9ffdbf6cd01833bcfaf8acaf19b9d995683d33b8ed3be3abb94cc66e",
@@ -194,6 +194,8 @@
     "ads/reason-ai/longest-customer/assets/landscape.mp4": "35c254635268dd3a64c9c830d094e469b831fb2baa5098dcc39ac26ab4ff8226",
     "ads/reason-ai/longest-customer/assets/portrait.mp4": "9568ebe5c1afff89407a497c386d135c8c5cfc6b250e802e6b9ace2fd72eab28",
     "assets/forbidden-branding-mark.png": "a82863401f7da3ecc39690408ebc038e2a1e85d006b09b56936fa9da46c21e88",
-    "assets/jitan-branding-mark.png": "9c65a36df73306487735f192c0592819714f0bd1f7b64c5b5fc4a094ede94356"
+    "assets/jitan-branding-mark.png": "9c65a36df73306487735f192c0592819714f0bd1f7b64c5b5fc4a094ede94356",
+    "assets/videos/06-office.mp4": "fe237e1d503840014512163305d788d57b16e9157232be7b92d2284e370155db",
+    "assets/videos/07-entrance.mp4": "daa4840ccbb157ada8c8a5a19d66067af1e3854d08c782521b7784883fb5be93"
   }
 }
