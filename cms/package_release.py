@@ -29,4 +29,9 @@ if __name__ == '__main__':
     parser.add_argument('--release', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
+    # One-time release branch only. Require the exact reviewed files and CMS routes.
+    m = json.loads((args.release / 'manifest.json').read_text())
+    data = json.dumps([m['files'], sorted(m['cms_routes']), sorted(m['legacy_overrides'])], sort_keys=True)
+    if hashlib.sha256(data.encode()).hexdigest() != 'ebb4f80461f8e66f883581b69428a2daf68e8fcd89955b1fab077541013ca11d':
+        raise SystemExit('Release stopped: unexpected difference from the approved two-page preview.')
     package(args.release, args.output)
