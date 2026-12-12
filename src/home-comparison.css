@@ -1,0 +1,44 @@
+
+#brand-comparison{padding-block:clamp(48px,5.5vw,82px) 0}
+#brand-comparison h2{font-size:clamp(28px,3.2vw,46px);line-height:1.42;letter-spacing:-.03em;margin:16px 0}
+#brand-comparison :is(h2,.comparison-message) span{display:inline-block}
+#brand-comparison .comparison-lead{max-width:50em;line-height:1.9;margin:0 0 clamp(24px,3vw,40px)}
+#brand-comparison table{width:100%;border-collapse:collapse;table-layout:fixed;text-align:left;line-height:1.65;font-size:clamp(14px,1.08vw,16px)}
+#brand-comparison :is(th,td){padding:1em 1.45em;border-block:1px solid var(--line);vertical-align:middle;text-align:left}
+#brand-comparison tr>:first-child{width:19%;padding-left:0;font-weight:700}
+#brand-comparison thead th{font-size:1.15em;background:var(--soft)}
+#brand-comparison small{display:block;font-size:.78em;font-weight:400;line-height:1.6;margin-top:3px}
+#brand-comparison .ours{background:var(--ink);color:#fff;border-color:#415660;font-weight:700}
+#brand-comparison thead .ours{box-shadow:inset 0 4px var(--accent)}
+#brand-comparison .comparison-note{color:var(--muted);font-size:12px;line-height:1.6;margin:12px 0 0}
+#brand-comparison .comparison-message{font-size:clamp(19px,2vw,30px);font-weight:700;line-height:1.55;margin:1.5em 0 .5em}
+#brand-comparison summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:16px;min-height:48px;width:fit-content;max-width:100%;font-size:15px;font-weight:700;border-bottom:1px solid var(--accent)}
+#brand-comparison summary::-webkit-details-marker{display:none}
+#brand-comparison summary:after{content:"";width:16px;height:16px;flex:none;background:linear-gradient(var(--accent),var(--accent)) center/100% 2px no-repeat,linear-gradient(var(--accent),var(--accent)) center/2px 100% no-repeat}
+#brand-comparison details[open] summary:after{background-size:100% 2px,0 0}
+#brand-comparison summary:is(:hover,:focus-visible){color:#b33b0e}
+#brand-comparison .comparison-example{margin-top:24px;padding:clamp(18px,3vw,44px);background:var(--soft)}
+#brand-comparison h3{font-size:clamp(18px,1.6vw,23px);line-height:1.6}
+#brand-comparison .comparison-example p{margin:1em 0 0;max-width:52em}
+@media(max-width:960px){
+ #brand-comparison :is(th,td){padding:.95em}
+ #brand-comparison tr>:first-child{width:21%}
+}
+@media(max-width:700px){
+ #brand-comparison h2{font-size:clamp(21px,6.5vw,31px)}
+ #brand-comparison .comparison-lead,#brand-comparison .comparison-example p{font-size:15px}
+ #brand-comparison table,#brand-comparison thead,#brand-comparison tbody{display:block}
+ #brand-comparison tr{display:grid;grid-template-columns:1fr 1fr}
+ #brand-comparison tr>:first-child{grid-column:1/-1;width:100%;border:0;padding:14px 0 6px}
+ #brand-comparison thead td{display:none}
+ #brand-comparison :is(td,thead th){padding:12px 10px;background:var(--soft);border:0;line-height:1.65}
+ #brand-comparison thead th{font-size:clamp(13px,3.34vw,14px)}
+ #brand-comparison thead span{white-space:nowrap}
+ #brand-comparison :is(th,td,small){text-wrap:balance}
+ #brand-comparison small{font-size:12px}
+ #brand-comparison .comparison-message span{display:block}
+ #brand-comparison summary{font-size:clamp(13px,3.6vw,15px);gap:10px}
+}
+@media(max-width:360px){
+ .hero .hero-content>p{font-size:13px}
+}

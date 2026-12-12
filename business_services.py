@@ -52,7 +52,9 @@ def build_business_pages(page, section, sh, eyebrow, button, a):
         '保険代理店は、保険会社のために契約の締結を代理・媒介します。'
         '少額短期保険業の登録を受けると、貴社の子会社が、お客様のリスクに合わせて保険を設計し、自ら引き受けます。'
         'ベレネッツが貴社と事業の構想を練り、専門会社とともに商品設計・登録申請・運営体制づくりを支援します。']
-    intro = '顧客や現場の課題を起点に、自社でサービスを開発し、パートナーと新しい事業を立ち上げます。'
+    intro = ('お客様が、必要な情報にたどり着けない。企業が、自社の強みを生かせる商機に気づけない。'
+             'ブランディングの現場で見つけたこうした機会損失を減らすために、'
+             'ベレネッツはAI・アプリ・システムの開発を始めました。')
     page(BUSINESS, '事業開発', section(sh('BUSINESS DEVELOPMENT', '現場の課題から生まれた事業。')
         + service_cards(BUSINESS_MENU_LINKS, descriptions, dict(BUSINESS_LINKS))), en='BUSINESS DEVELOPMENT', lead=intro, group='services')
 
