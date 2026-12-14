@@ -29,4 +29,8 @@ if __name__ == '__main__':
     parser.add_argument('--release', type=Path, required=True)
     parser.add_argument('--output', type=Path, required=True)
     args = parser.parse_args()
+    manifest = json.loads((args.release / "manifest.json").read_text())
+    data = json.dumps([manifest["files"], sorted(manifest["cms_routes"]), sorted(manifest["legacy_overrides"])], sort_keys=True)
+    if hashlib.sha256(data.encode()).hexdigest() != "bc15263027fe1d53329b42ef6e39f2b27d889e4bd863cc955ec1b39a046d48b4":
+        raise SystemExit("Release stopped: files differ from the approved two-page preview.")
     package(args.release, args.output)
