@@ -35,3 +35,11 @@ def build_branding_guide(root, dist, production):
         ad_html = re.sub(r'<script>\(function\(w,d,s,l,i\).*?</script>', '', ad_html, flags=re.S)
         shutil.copy2(target / 'lead-config.js', ad_target / 'lead-config.js')
     (ad_target / 'index.html').write_text(ad_html)
+
+    # The search LP shares assets, form handling and delivery with the original LP.
+    search_target = dist / 'ads' / 'branding-search'
+    search_target.mkdir(parents=True, exist_ok=True)
+    search_html = (ad_source / 'search.html').read_text()
+    if not production:
+        search_html = re.sub(r'<script>\(function\(w,d,s,l,i\).*?</script>', '', search_html, flags=re.S)
+    (search_target / 'index.html').write_text(search_html)
