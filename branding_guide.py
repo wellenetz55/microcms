@@ -43,3 +43,45 @@ def build_branding_guide(root, dist, production):
     if not production:
         search_html = re.sub(r'<script>\(function\(w,d,s,l,i\).*?</script>', '', search_html, flags=re.S)
     (search_target / 'index.html').write_text(search_html)
+
+    # Search group "company" has its own entry and form script.
+    company = dist / 'ads' / 'branding-company'
+    company.mkdir(parents=True, exist_ok=True)
+    html = (ad_source / 'company.html').read_text()
+    if not production:
+        html = re.sub(r'<script>\(function\(w,d,s,l,i\).*?</script>', '', html, flags=re.S)
+    (company / 'index.html').write_text(html)
+    flow = (ad_source / 'lead-flow.js').read_text()
+    if flow.count('/ads/branding-search/') != 1:
+        raise ValueError('Check search form attribution paths')
+    (company / 'lead-flow.js').write_text(flow.replace('/ads/branding-search/', '/ads/branding-company/'))
+
+    # Keep the canonical corporate pages untouched. Only ad copies have the PDF shortcut.
+    shortcut = """<style>
+    body{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+    #guide-shortcut{position:fixed;bottom:calc(12px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:min(92%,430px);padding:15px 0;text-align:center;border-radius:30px;background:#c74500;color:white;font:bold clamp(13px,3.7vw,16px)/1.5 sans-serif;box-shadow:0 3px 16px #0003;z-index:90;text-decoration:none}
+    </style><a id="guide-shortcut" href="/ads/branding-company/#leadform">事例とチェックリストを無料で受け取る</a>
+    <script>
+    (() => {
+      const link = document.getElementById('guide-shortcut');
+      const out = new URL(link.href);
+      const params = new URLSearchParams(location.search);
+      const expected = {utm_source:'google',utm_medium:'cpc',utm_campaign:'corporate_branding_search_202701',utm_content:'company'};
+      if (Object.entries(expected).every(([k,v]) => params.get(k) === v)) {
+        out.search = new URLSearchParams(expected).toString();
+        for (const key of ['gclid','wbraid','gbraid']) {
+          const id = params.get(key);
+          if (id && /^[A-Za-z0-9_.~-]{1,512}$/.test(id)) out.searchParams.set(key,id);
+        }
+      }
+      if (params.get('tracking_qa') === '1') out.searchParams.set('tracking_qa','1');
+      link.href = out.href;
+    })();
+    </script>"""
+    for slug, original in [('cases','case_study'), ('flow','branding/approrach'),
+                           ('services','branding'), ('strengths','overview/what_we_do')]:
+        dest = company / slug
+        dest.mkdir(exist_ok=True)
+        page = (dist / original / 'index.html').read_text()
+        page = re.sub('<meta name="robots"[^>]*>', '<meta name="robots" content="noindex,follow">', page)
+        (dest / 'index.html').write_text(page.replace('</body>', shortcut + '</body>'))

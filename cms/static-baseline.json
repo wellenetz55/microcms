@@ -197,6 +197,12 @@
     "assets/forbidden-branding-mark.png": "a82863401f7da3ecc39690408ebc038e2a1e85d006b09b56936fa9da46c21e88",
     "assets/jitan-branding-mark.png": "9c65a36df73306487735f192c0592819714f0bd1f7b64c5b5fc4a094ede94356",
     "assets/videos/06-office.mp4": "fe237e1d503840014512163305d788d57b16e9157232be7b92d2284e370155db",
-    "assets/videos/07-entrance.mp4": "daa4840ccbb157ada8c8a5a19d66067af1e3854d08c782521b7784883fb5be93"
+    "assets/videos/07-entrance.mp4": "daa4840ccbb157ada8c8a5a19d66067af1e3854d08c782521b7784883fb5be93",
+    "ads/branding-company/cases/index.html": "f785bae85bc4def412bbd9c179d55c7a473310648070506ad58758b73d13cad2",
+    "ads/branding-company/flow/index.html": "f87a3e20e48690ca421421659b51566f78a86bf59202c1cb8cccd249bd992377",
+    "ads/branding-company/index.html": "55aa0cee1c6cfa867679fd6d0f1cd6b854fe4751e4accb6b160deb54269727ea",
+    "ads/branding-company/lead-flow.js": "f6a65ecf077f3912b3c2b9aa06208294d1178baf3f2c21c2d6df3353e3c43593",
+    "ads/branding-company/services/index.html": "9b8cf0254186a7bc359cb78f4a930e68ed6f7091b468ded837009b8fb57a4bee",
+    "ads/branding-company/strengths/index.html": "d2104eef9f7da230f15a3348b772141d1c9b8941e4624b6c18e442a2408226e3"
   }
 }
