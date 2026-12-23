@@ -9,13 +9,17 @@
   var form = document.getElementById('leadform');
   var params = new URLSearchParams(location.search);
   var allowed = {utm_source:['facebook','instagram','meta','fb','ig'],utm_medium:['paid_social'],utm_campaign:['branding_market_teams'],utm_content:['market','teams']};
+  var searchCampaigns = ['corporate_branding_search_202612'];
+  if (location.pathname === '/ads/branding-search/') {
+    searchCampaigns.push('corporate_branding_search_202701');
+  }
   if (params.get('utm_source') === 'google' &&
       params.get('utm_medium') === 'cpc' &&
-      params.get('utm_campaign') === 'corporate_branding_search_202612' &&
+      searchCampaigns.indexOf(params.get('utm_campaign')) >= 0 &&
       ['consulting', 'company'].indexOf(params.get('utm_content')) >= 0) {
     allowed = {
       utm_source: ['google'], utm_medium: ['cpc'],
-      utm_campaign: ['corporate_branding_search_202612'], utm_content: ['consulting', 'company']
+      utm_campaign: searchCampaigns, utm_content: ['consulting', 'company']
     };
   }
   var attribution = {};

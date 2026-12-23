@@ -45,7 +45,7 @@ h1{font-size:clamp(42px,4.2vw,54px)}@media(max-width:760px){.mobile-break{displa
   const cfg = window.BRANDING_LEAD_CONFIG;
   if (!cfg || cfg.mode !== 'production') return;
   cfg.publicBase = 'https://www.wellenetz.co.jp/ads/branding-search/';
-  cfg.campaign = 'corporate_branding_search_202612';
+  cfg.campaign = 'corporate_branding_search_202701';
   // Test submissions use the existing preview storage namespace, never a live lead token.
   if (new URLSearchParams(location.search).get('tracking_qa') === '1') {
     cfg.mode = 'test';
