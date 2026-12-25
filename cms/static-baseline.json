@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "review": "Center only the upper tagline in the shared header, preserving the wordmark and caption.",
+  "review": "Update the two Wellenetz statements in the home comparison table.",
   "files": {
     "404/index.html": "bba0712562a5bd790aa6d07fb7558f7faecff51cdfbf74b40bdbdad4c3787f32",
     "404.html": "bba0712562a5bd790aa6d07fb7558f7faecff51cdfbf74b40bdbdad4c3787f32",
@@ -128,7 +128,7 @@
     "cookie-policy/index.html": "c06e697cb351efb4630ca864319214cfedb5031ea275f85c490558511a6cc9c1",
     "creative/index.html": "ebfaa43969ca905064033f3062c4c7afa71180a37f0750e9599fe20ae7ac93b5",
     "handle_personal_data/index.html": "6c94c801c674c20423b99d6be8595c1b82e1f87a9988e3afba47196a39e5f09a",
-    "index.html": "378647b9484533518d4fdc2ab3815463fe2b17edaf9a5c12f651e9f0e031c9a9",
+    "index.html": "886404a436747cab483512116d136622d6ad558350c60ce3ca23469d4f01e03a",
     "inquiry/general/index.html": "34e28a9a1513834f0cca8e00c1d61305510732cf9d651597c750b63a291199f3",
     "inquiry/index.html": "07c1a32e9db39c6fafa05806901245ca024bf72cf4c6c5ed95725339a4dda6d6",
     "inquiry/instructor_requests/index.html": "f9731d55ad0389daf6a8f15127395c34fe920ac58a162b88aa1a3fde2fc5ed49",
