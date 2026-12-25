@@ -7,7 +7,7 @@ NAV = [
   ('/news/','ニュース・お知らせ',[]),('/resources/','無料コンテンツ',[]),('/brandingseminar_free/','無料ブランディングセミナー',[]),
  ], []),
  ('/services/', '事業内容', 'OUR SERVICES', [
-  ('/branding/', 'ブランディング', [('/branding/forbidden/','禁断のブランディング'),('/branding/jitan/','時短ブランディング'),('/branding/reason-ai/','選ばれる理由AI')]),
+  ('/branding/', 'ブランディング', [('/branding/btob/','BtoBブランディング'),('/branding/forbidden/','禁断のブランディング'),('/branding/jitan/','時短ブランディング'),('/branding/reason-ai/','選ばれる理由AI')]),
   ('/marketing/', 'マーケティング', MARKETING_LINKS),
   ('/creative/', 'クリエイティブ制作', []),
   (BUSINESS, '事業開発', BUSINESS_MENU_LINKS),
