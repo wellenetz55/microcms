@@ -3,7 +3,7 @@ from html import escape as E
 import json,re,urllib.parse,hashlib,sys,shutil
 from navigation import desktop_navigation, mobile_navigation
 from business_services import BUSINESS, KINQR, LEGACY, build_business_pages, write_legacy_pages
-from contact_form import contact_form
+from contact_form import contact_form, FORMS
 from thank_you import thank_you_content
 ROOT=Path(__file__).resolve().parent;SRC=ROOT/'src'
 PRODUCTION='--production' in sys.argv
@@ -37,6 +37,9 @@ def page(path,title,body,en='',lead='',group='',hero=True,cta=True):
  # Page-specific styles never change the shared CSS/JS version or other pages.
  if 'id="inquiry-category"' in body:
   html=html.replace('</head>', '<style>#inquiry-category{padding:0;border:0;margin:0 0 2rem;min-inline-size:0}#inquiry-category legend{font-weight:700;margin-bottom:.75rem}.inquiry-choices{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:.6rem}.inquiry-choice{display:flex;align-items:center;gap:.7rem;min-height:52px;padding:.65rem .9rem;border:1px solid var(--line);cursor:pointer;font-weight:600}.inquiry-choice:has(:checked){border-color:var(--ink);background:var(--soft)}.inquiry-choice:focus-within{outline:2px solid var(--ink);outline-offset:2px}.inquiry-choice input{width:1.1rem;height:1.1rem;margin:0;accent-color:var(--ink);flex:none}</style></head>')
+ if path in ('/resources/branding-check/', '/brandingseminar_free/'):
+  style='checkup.css' if path.startswith('/resources/') else 'seminar.css'
+  html=html.replace('</head>', '<style>'+(SRC/style).read_text()+'</style></head>')
  if path in ('/', '/branding/btob/'):
   html=html.replace('</head>', '<style>'+(SRC/'btob.css').read_text()+'</style></head>')
  if path=='/':
@@ -242,7 +245,7 @@ page('/inquiry/reason-ai/','選ばれる理由を探る無料相談',section(con
 # News and columns have real article detail routes.
 page('/news/','ニュース・お知らせ',section(newsrows(news,'NEWS'))+'<div class="wrap" style="padding-bottom:60px">'+a('https://www.wellenetz.co.jp/news/','過去のニュースを公式サイトで読む','text-link')+'</div>',en='NEWS',lead='ベレネッツの活動や、新しいコンテンツの公開情報をお届けします。')
 page('/column/','視点が変わると、<br>事業が変わる。',section(newsrows(columns,'COLUMN'))+'<div class="wrap" style="padding-bottom:60px">'+a('https://www.wellenetz.co.jp/column/','過去のコラムを公式サイトで読む','text-link')+'</div>',en='INSIGHTS / COLUMN',lead='ブランディングとマーケティングの現場から、企業の可能性を考えるコラム。')
-page('/resources/','ブランドを考える、<br>最初の一歩に。',section(sh('KNOWLEDGE & RESOURCES','学ぶ・読む・相談する。')+cards([('https://corporate-branding.jp/useful_contents/','RESOURCES','無料コンテンツ','企業ブランディングを学ぶ資料・コンテンツを、公式サービスサイトで公開しています。'),('/brandingseminar_free/','ONLINE SEMINAR','無料ブランディングセミナー','ブランディングの考え方や、具体的な実例を学ぶ。'),('/column/','INSIGHTS','コラム','企業や市場を捉え直す、ブランディングの視点。')]))+section(sh('SELF CHECK','自社の現状を整理したい方へ。')+'<div class="grid2">'+card('https://www.wellenetz.co.jp/forms/branding-diagnosis-app.html','BRANDING DIAGNOSIS','BtoBブランディング必要度診断','公式サイトの診断で、自社の状況を振り返る。')+card('/wellenetz-menu/','YOUR CHALLENGE','課題別アプローチ','解決したい課題から、適したサービスを見つける。')+'</div>','soft'),en='FREE RESOURCES',lead='無料コンテンツ、セミナー、コラム。貴社の状況に合う入り口をお選びください。')
+page('/resources/','ブランドを考える、<br>最初の一歩に。',section(sh('KNOWLEDGE & RESOURCES','学ぶ・読む・相談する。')+cards([('https://corporate-branding.jp/useful_contents/','RESOURCES','無料コンテンツ','企業ブランディングを学ぶ資料・コンテンツを、公式サービスサイトで公開しています。'),('/brandingseminar_free/','ONLINE SEMINAR','無料ブランディングセミナー','御社だけで学べる90分。オンライン開催・5名まで。売り込みはありません。'),('/column/','INSIGHTS','コラム','企業や市場を捉え直す、ブランディングの視点。')]))+section(sh('SELF CHECK','自社の現状を整理したい方へ。')+'<div class="grid2">'+card('/resources/branding-check/','BRANDING DIAGNOSIS','BtoBブランディング必要度診断','全10問・約3分。5つの観点から優先課題と今週の取り組みを確認できます。登録不要です。','無料で診断する')+card('/wellenetz-menu/','YOUR CHALLENGE','課題別アプローチ','解決したい課題から、適したサービスを見つける。')+'</div>','soft'),en='FREE RESOURCES',lead='無料コンテンツ、セミナー、コラム。貴社の状況に合う入り口をお選びください。')
 # Source-led branches retain factual detail and legal wording.
 custom={i['path'] for i in inventory}
 titles={'/branding/sns_branding/':('SNSブランディング','SOCIAL BRANDING','潜在ニーズを呼び覚まし、顧客の「知りたい」を育てる。'),'/branding/attracting_branding/':('BtoB集客ブランディング','BtoB BRANDING','意思決定者の潜在的な課題を、解決策との出会いにつなげる。'),'/branding/recruitment_branding/':('採用ブランディング','RECRUITMENT BRANDING','企業の隠れた魅力と、まだ出会えていない人材をつなぐ。'),'/branding/branding_for_venture_Investment/':('出資獲得のためのブランディング','STARTUP BRANDING','技術の価値を、投資家に届く事業の言葉へ。'),'/marketing/support/':('マーケティング支援','MARKETING SUPPORT','顧客が自ら興味を持ち、調べ、相談したくなる仕組みをつくる。'),'/overview/unique_branding/':('ブランディングが向き合う経営課題','BUSINESS IMPACT','選ばれる理由を明確にし、事業の課題を解決するために。'),'/overview/message/':('ブランディングは、顧客の認識をつくること。','MESSAGE','代表取締役 平松 誠一からのメッセージ。'),'/brandingseminar_free/':('無料ブランディングセミナー','ONLINE SEMINAR','企業ブランディングの考え方を、具体的な事例から。')}
@@ -252,7 +255,12 @@ for p in sources:
  title,en,lead=titles.get(path,(E(p['title']) if p.get('_cms') else p['title'],'COLUMN' if '/column/' in path else 'NEWS' if '/news/' in path else 'POLICY',''))
  contents=article(p)
  if path=='/overview/message/':contents='<div class="split" style="margin-bottom:60px"><img class="portrait" src="/assets/author_hiramatsu.png" alt="代表取締役 平松誠一"><div>'+eyebrow('REPRESENTATIVE DIRECTOR')+'<h2 style="font-size:38px;margin:20px 0">平松 誠一</h2><p>Seiichi Hiramatsu</p><p>NTTドコモ出身。広告宣伝・マーケティングの経験を経て、企業の価値が伝わるブランディングを支援。</p></div></div>'+contents
- if path=='/brandingseminar_free/':contents='<div class="actions" style="margin:0 0 40px">'+button(p['url'],'開催情報・お申し込みは公式サイトへ','orange')+'</div>'+contents
+ if path=='/brandingseminar_free/':
+  form=(SRC/'seminar-form.html').read_text().replace('GENERAL_ACTION',FORMS['general'][1] if PRODUCTION else '#reservation')
+  if not PRODUCTION:
+   form='<p class="form-note">プレビュー用です。入力内容の確認までお試しいただけます。実際には送信されません。</p>'+form.replace('method="post"', 'method="post" onsubmit="event.preventDefault()"')+'<script>document.getElementById("contact-inquiry-form").addEventListener("submit",function(e){e.preventDefault();if(!document.getElementById("contact-review").hidden){e.stopImmediatePropagation();document.getElementById("contact-submit-status").textContent="プレビューのため送信していません。"}})</script>'
+  page(path,'無料ブランディングセミナー',(SRC/'seminar.html').read_text().replace('FORM_HERE',form),en='ONLINE SEMINAR',hero=False,cta=False)
+  continue
  related=''
  if path.startswith(('/branding/','/marketing/')):related=section(sh('EXPLORE MORE','関連するサービス。')+cards(services,columns=2),'soft')
  page(path,title,section(contents)+related,en=en,lead=lead,group='services' if path.startswith(('/branding/','/marketing/')) else '')
@@ -266,6 +274,10 @@ page('/sitemap/','サイトマップ',section(links),en='SITE MAP',lead='Wellene
 page('/inquiry/thanks/','お問い合わせありがとうございます',thank_you_content(),en='THANK YOU',hero=False,cta=False)
 page('/404/','ページが見つかりません',section('<div class="error-page"><h2>404</h2><p>URLをご確認いただくか、トップページからお探しください。</p><div class="actions">'+button('/','トップページへ')+button('/sitemap/','サイトマップ','outline')+'</div></div>'),en='NOT FOUND')
 page('/branding/btob/','BtoBブランディングについて',(SRC/'btob.html').read_text(),en='BtoB BRANDING',group='services',hero=False,cta=False)
+page('/resources/branding-check/','BtoBブランディング必要度診断',(SRC/'checkup.html').read_text()+'<script>'+(SRC/'checkup.js').read_text()+'</script>',en='SELF CHECK',hero=False,cta=False)
+legacy_check=DIST/'forms/branding-diagnosis-app.html'
+legacy_check.parent.mkdir(parents=True,exist_ok=True)
+legacy_check.write_text('<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/resources/branding-check/"><title>BtoBブランディング必要度診断</title></head><body><a href="/resources/branding-check/">BtoBブランディング必要度診断へ</a></body></html>')
 (DIST/'404.html').write_text((DIST/'404/index.html').read_text())
 (ROOT/'page-inventory.json').write_text(json.dumps(inventory,ensure_ascii=False,indent=2))
 from seo import finalize_seo

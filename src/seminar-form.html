@@ -1,0 +1,15 @@
+<form id="contact-inquiry-form" class="formrun" action="GENERAL_ACTION" method="post" accept-charset="UTF-8">
+<div id="contact-fields">
+<input type="hidden" name="お問い合わせ種別" value="無料ブランディングセミナー仮予約">
+<input type="hidden" name="件名" value="【仮予約】ブランディングの始め方（90分）">
+<div class="field"><label for="fc-name">お名前<span class="required">必須</span></label><input type="text" id="fc-name" name="お名前" autocomplete="name" required maxlength="100" pattern=".*\S.*"></div>
+<div class="field"><label for="fc-email">メールアドレス<span class="required">必須</span></label><input id="fc-email" type="email" name="メールアドレス" autocomplete="email" required></div>
+<div class="field"><label for="fc-company">会社名<span class="field-optional">任意</span></label><input id="fc-company" name="会社名" autocomplete="organization" maxlength="150"></div>
+<div class="field"><label for="fc-request">ご希望の日時・参加人数・ご質問<span class="field-optional">任意</span></label><textarea id="fc-request" name="お問い合わせ内容" rows="3" maxlength="2000" placeholder="例　平日の午後、営業と広報の3名で参加希望"></textarea></div>
+<div class="contact-consent"><a href="/handle_personal_data/" target="_blank" rel="noopener">個人情報の取扱いについて（別タブで開きます）</a><label><input type="checkbox" name="個人情報の取扱いへの同意" value="同意する" required><span>個人情報の取扱いに同意する<span class="required">必須</span></span></label></div>
+</div>
+<div class="_formrun_gotcha" aria-hidden="true"><input type="text" name="_formrun_gotcha" tabindex="-1" autocomplete="off" aria-label="この欄は空欄のままにしてください"></div>
+<section id="contact-review" class="form-status" hidden><h2 id="contact-review-title" tabindex="-1">仮予約内容の確認</h2><p>まだ送信されていません。</p><dl id="contact-review-values" class="contact-review-values"></dl></section>
+<div class="form-actions"><button class="button outline" type="button" id="contact-edit" hidden>入力内容を修正する</button><button class="button" type="submit" id="contact-submit">仮予約を送信する</button></div>
+<p id="contact-submit-status" role="status"></p>
+</form>

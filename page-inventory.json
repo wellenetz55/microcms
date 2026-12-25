@@ -513,5 +513,10 @@
     "path": "/branding/btob/",
     "title": "BtoBブランディングについて",
     "group": "services"
+  },
+  {
+    "path": "/resources/branding-check/",
+    "title": "BtoBブランディング必要度診断",
+    "group": "SELF CHECK"
   }
 ]

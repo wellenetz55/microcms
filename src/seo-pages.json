@@ -537,9 +537,15 @@
     "type": "WebPage",
     "service": true
   },
+  "/resources/branding-check/": {
+    "title": "BtoBブランディング必要度診断｜無料・全10問 | ベレネッツ",
+    "description": "10問で自社の強みの伝わり方をセルフチェック。5つの観点から、優先して取り組む課題と具体策を確認できます。登録不要・約3分。",
+    "image": "/assets/hero.jpg",
+    "type": "WebPage"
+  },
   "/brandingseminar_free/": {
     "title": "無料ブランディングセミナー | ベレネッツ",
-    "description": "ベレネッツの無料ブランディングセミナーをご案内。企業ブランディングを考えるための視点や、セミナーに関する情報をご確認いただけます。",
+    "description": "ブランディングの始め方を学ぶ90分の無料オンラインセミナー。御社だけの個別開催で5名まで参加可能。売り込みはありません。",
     "image": "/assets/hero.jpg",
     "type": "WebPage",
     "service": false

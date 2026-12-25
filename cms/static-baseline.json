@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "review": "Update the two Wellenetz statements in the home comparison table.",
+  "review": "Restore the BtoB self-check and update the free seminar and privacy links.",
   "files": {
     "404/index.html": "bba0712562a5bd790aa6d07fb7558f7faecff51cdfbf74b40bdbdad4c3787f32",
     "404.html": "bba0712562a5bd790aa6d07fb7558f7faecff51cdfbf74b40bdbdad4c3787f32",
@@ -71,7 +71,7 @@
     "branding/reason-ai/index.html": "2063367342447b74bd57e64dac2026524738c1c76ba7076e53e0aca1a5ab9c92",
     "branding/recruitment_branding/index.html": "e402585c60430313733b71b931d53a68ba73b1bef64b6340e67b3bd5c408e94b",
     "branding/sns_branding/index.html": "40ec2709e74fc9a8290a38dbbac1ff4119f70d8de89798cf21333af7945e2d10",
-    "brandingseminar_free/index.html": "05633e21fe604b5c891b5b4fb5d188d6103db27e86802bc0baf7c074e3a6d929",
+    "brandingseminar_free/index.html": "b9234a8910cb68e21fd875f60502b91b776692107574a268d0ebb515a5946afb",
     "case_category/apparel/index.html": "864b67a5c859485936d0e5b6297ea152f98689c0d89ace9728832b8f7d8a97bd",
     "case_category/aviation/index.html": "b3efa52a954bf150a204d7e2f5eeb5bb79234f6dc7d8a8033453fe280904ea6a",
     "case_category/beauty_manufacturing/index.html": "9683a18c3c76f85c6feead20f22e82a870422725bc5c1af2174a29729e5dc5fb",
@@ -152,7 +152,7 @@
     "overview/unique_branding/index.html": "c9cf3de2eeec6659b24a6f1b844ec84dd7650bb9903f90c698342ee34f0726d2",
     "overview/what_we_do/index.html": "df4fb09eec925416d9ff140b813bb2a59173d6bb25dedc6795c5673e10e64386",
     "privacy-policy/index.html": "fd78300fc3eee6acc68d7320b42129f61acbc6f6efd565d525494479d67d783c",
-    "resources/index.html": "c77aeac96148d0bc51be360bc36a235264ea573df2c36aa76b108f9564e52482",
+    "resources/index.html": "dec9d433b55a838ee46eae1bb1da5f4bb0dac4b94369ba8a09ed3820f5a49f7c",
     "robots.txt": "f81381e19294c1f0ac0857508ec4690b1227943066f15a56d0a57ee7c16cc9ad",
     "services/index.html": "ff8a0be4cd330b7bb9456541698fa60f9a35c55b140f5e4cb15f9ad83158f965",
     "specified_commercial_transactions/index.html": "92205d6218b52749485074c1b3b4ef77a475dbd35bb4023094f35ef04c0a331d",
@@ -204,6 +204,8 @@
     "ads/branding-company/lead-flow.js": "f6a65ecf077f3912b3c2b9aa06208294d1178baf3f2c21c2d6df3353e3c43593",
     "ads/branding-company/services/index.html": "2cd71aa8c0da8f3540ad84241a25423530ec26012024d516d953e8b9d66e0ea1",
     "ads/branding-company/strengths/index.html": "745a46303a7e221dec76f2bb55063f7e29ebba9ed0e97cc2b718c15dbd64455b",
-    "branding/btob/index.html": "9e9bd5e958498d553e48a577c87adfcc372977141675b9889b75141edc689c8e"
+    "branding/btob/index.html": "9e9bd5e958498d553e48a577c87adfcc372977141675b9889b75141edc689c8e",
+    "resources/branding-check/index.html": "6e1deb008f63a5b9a4afe8ab351ae0000823ec53d8fc0bcad03657fa14813277",
+    "forms/branding-diagnosis-app.html": "a710170e2287637a150c588218661b27e391b864a9a4eb66728f12bcd1ed55b9"
   }
 }
