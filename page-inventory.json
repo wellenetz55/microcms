@@ -508,5 +508,10 @@
     "path": "/404/",
     "title": "ページが見つかりません",
     "group": "NOT FOUND"
+  },
+  {
+    "path": "/branding/btob/",
+    "title": "BtoBブランディングについて",
+    "group": "services"
   }
 ]

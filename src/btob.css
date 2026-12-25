@@ -1,0 +1,70 @@
+
+:is(#btob,#btob-banner){container-type:inline-size;background:white;color:#112937;font-size:clamp(15px,1.16vw,18px);line-height:1.95;max-width:1500px;margin:auto;--o:#e94c19;--n:#102733;--p:#edf4f6}
+:is(#btob,#btob-banner) *{box-sizing:border-box}
+:is(#btob,#btob-banner) [hidden]{display:none!important}
+:is(#btob,#btob-banner) button,:is(#btob,#btob-banner) a{cursor:pointer;color:inherit;text-decoration:none;font:inherit;font-weight:700}
+:is(#btob,#btob-banner) button{border:0;background:none;padding:0}
+:is(#btob,#btob-banner) section{padding:6% 6.5%}
+:is(#btob,#btob-banner) .bb-dark{background:var(--n);color:white}
+:is(#btob,#btob-banner) .mist{background:var(--p)}
+:is(#btob,#btob-banner) .bb-tag{display:flex;align-items:center;gap:10px;letter-spacing:.14em;font:bold 11px Arial;margin-bottom:20px}
+:is(#btob,#btob-banner) .bb-tag:before{content:"";width:26px;height:2px;background:var(--o)}
+:is(#btob,#btob-banner) h1,:is(#btob,#btob-banner) h2,:is(#btob,#btob-banner) h3{font-weight:800;line-height:1.48;letter-spacing:-.04em;margin:0 0 20px;text-wrap:balance}
+:is(#btob,#btob-banner) h1{font-size:clamp(22px,4.35cqw,55px)}
+:is(#btob,#btob-banner) h2{font-size:clamp(20px,3.1cqw,38px)}
+:is(#btob,#btob-banner) h3{font-size:clamp(17px,2.1cqw,23px);margin:12px 0}
+:is(#btob,#btob-banner) p{margin:12px 0;max-width:48em}
+:is(#btob,#btob-banner) .action{display:inline-flex;align-items:center;justify-content:space-between;gap:22px;padding:16px 22px;background:#d9400d;color:white;font-size:13px;line-height:1.6;margin-top:18px;text-align:left}
+:is(#btob,#btob-banner) .action:after{content:"→";font:22px Arial}
+:is(#btob,#btob-banner) .action:hover{background:#b4340a}
+:is(#btob,#btob-banner) .pair,:is(#btob,#btob-banner) .bb-layout{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+:is(#btob,#btob-banner) .bb-layout{grid-template-columns:1.5fr 1fr}
+:is(#btob,#btob-banner) .seal{position:relative;display:grid;place-content:center;text-align:center;aspect-ratio:1;width:min(100%,320px);margin:auto;background:repeating-radial-gradient(circle,transparent 0 8px,#93c2d22b 8px 9px);border-radius:50%;font-size:13px;font-weight:bold}
+:is(#btob,#btob-banner) .seal strong{font:700 clamp(72px,12cqw,140px)/1 Arial;color:#ffab79;letter-spacing:-.055em}
+:is(#btob,#btob-banner) .seal small{font-size:.38em}
+:is(#btob,#btob-banner) .bb-lead{font-size:clamp(15px,1.9cqw,21px);font-weight:bold}
+:is(#btob,#btob-banner) .art{width:100%;display:block}
+:is(#btob,#btob-banner) .bb-stats{display:flex;justify-content:space-around;padding:24px 2%;text-align:center;font-size:12px}
+:is(#btob,#btob-banner) .bb-stats div{width:33%;border-right:1px solid #53636a}
+:is(#btob,#btob-banner) .bb-stats div:last-child{border:0}
+:is(#btob,#btob-banner) .bb-stats b{display:block;line-height:1.4;font-size:clamp(18px,3cqw,34px);color:#ffab79}
+:is(#btob,#btob-banner) .line,:is(#btob,#btob-banner) details,:is(#btob,#btob-banner) .case{border-top:1px solid #bbcbd1;padding:18px 0}
+:is(#btob,#btob-banner) .line,:is(#btob,#btob-banner) .case{display:grid;grid-template-columns:30% 1fr;gap:14px}
+:is(#btob,#btob-banner) .case:hover,:is(#btob,#btob-banner) summary:hover{color:#c53b0e}
+:is(#btob,#btob-banner) .flow{display:grid;grid-template-columns:repeat(6,1fr);gap:4px;margin:26px 0 12px}
+:is(#btob,#btob-banner) .flow div{background:#dbeaf1;padding:16px 5px;text-align:center;font-size:12px}
+:is(#btob,#btob-banner) .flow b{display:block;font-size:15px}
+:is(#btob,#btob-banner) .flow .meet{background:#ca3a0a;color:white}
+:is(#btob,#btob-banner) .branch{text-align:center;background:#fff;padding:22px 10px;align-self:stretch}
+:is(#btob,#btob-banner) .bar{background:#173b50;color:white;padding:14px;text-align:center;font-weight:bold}
+:is(#btob,#btob-banner) .accent{color:#bd380f;font-weight:bold}
+:is(#btob,#btob-banner) .steps{display:grid;grid-template-columns:1fr 36px 1fr;align-items:stretch;margin:25px 0}
+:is(#btob,#btob-banner) .steps>div{background:var(--p);padding:24px}
+:is(#btob,#btob-banner) .steps>span{margin:auto;font-size:24px;color:var(--o)}
+:is(#btob,#btob-banner) .tabs{display:flex;gap:20px;margin:22px 0}
+:is(#btob,#btob-banner) .tabs button{padding:10px 2px;border-bottom:3px solid transparent}
+:is(#btob,#btob-banner) .tabs [aria-pressed=true]{color:#ffae7f;border-color:#ff7945}
+:is(#btob,#btob-banner) .example{border-top:1px solid #59717d;padding:20px 0;display:grid;grid-template-columns:35% auto 1fr;gap:14px;align-items:center}
+:is(#btob,#btob-banner) .example b{font-size:17px;color:#ffba92}
+:is(#btob,#btob-banner) summary{font-weight:bold;cursor:pointer}
+:is(#btob,#btob-banner) details p{padding-left:18px}
+@container(max-width:670px){:is(#btob,#btob-banner) section{padding:36px 5%}:is(#btob,#btob-banner) .bb-layout{grid-template-columns:1fr}:is(#btob,#btob-banner) .seal{width:210px;grid-row:1}:is(#btob,#btob-banner) .art{max-width:280px;margin:auto}:is(#btob,#btob-banner) .flow{grid-template-columns:1fr}:is(#btob,#btob-banner) .flow div{display:flex;justify-content:space-between;padding:10px 16px;align-items:center}:is(#btob,#btob-banner) .steps,:is(#btob,#btob-banner) .line,:is(#btob,#btob-banner) .case,:is(#btob,#btob-banner) .example{grid-template-columns:1fr;gap:6px}:is(#btob,#btob-banner) .steps>span,:is(#btob,#btob-banner) .example span{transform:rotate(90deg);width:1.3em;text-align:center}:is(#btob,#btob-banner) .pair{gap:6px}:is(#btob,#btob-banner) .branch{font-size:12px}:is(#btob,#btob-banner) .branch h3{font-size:15px}:is(#btob,#btob-banner) .bb-stats{font-size:10px}:is(#btob,#btob-banner) .action{gap:10px;padding:14px}:is(#btob,#btob-banner) h1{font-size:6.45cqw}}
+#btob-banner{scroll-margin-top:12px}
+#btob-banner section{padding-block:3.5%;position:relative}
+#btob-banner .action:before{content:"";position:absolute;inset:0;z-index:1}
+#btob-banner section:hover .action{background:#b4340a}
+#btob-banner .bb-lead{color:white}
+#btob-banner .seal{width:min(100%,300px)}
+#btob .bb-layout p{max-width:35em}
+#btob h1{letter-spacing:-.055em}
+#btob .case{font-weight:600}
+#btob .bb-dark+.bb-dark{padding-top:1%}
+@container(max-width:670px){
+#btob-banner section{padding:32px 6%}
+#btob-banner .seal{width:185px}
+#btob-banner .bb-layout{text-align:center;gap:10px}
+#btob-banner .bb-tag{justify-content:center}
+#btob-banner h2{font-size:5.8cqw}
+#btob .bb-layout .art{grid-row:1;width:55%}
+#btob h2{font-size:5.25cqw}
+}
