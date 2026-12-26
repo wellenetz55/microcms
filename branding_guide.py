@@ -96,3 +96,16 @@ def build_branding_guide(root, dist, production):
         page = (dist / original / 'index.html').read_text()
         page = re.sub('<meta name="robots"[^>]*>', '<meta name="robots" content="noindex,follow">', page)
         (dest / 'index.html').write_text(page.replace('</body>', shortcut + '</body>'))
+
+    # Separate consulting routes retain their own attribution on return to the form.
+    consulting_shortcut = shortcut.replace('/ads/branding-company/', '/ads/branding-consulting/').replace(
+        "utm_content:'company'", "utm_content:'consulting'")
+    for slug, original in [('cases', 'case_study'), ('services', 'branding'),
+                           ('flow', 'branding/approrach'), ('about', 'overview'),
+                           ('profile', 'overview/message')]:
+        dest = consulting / slug
+        dest.mkdir(exist_ok=True)
+        page = (dist / original / 'index.html').read_text()
+        page = re.sub('<meta name="robots"[^>]*>', '', page)
+        page = page.replace('</head>', '<meta name="robots" content="noindex,follow"></head>')
+        (dest / 'index.html').write_text(page.replace('</body>', consulting_shortcut + '</body>'))
