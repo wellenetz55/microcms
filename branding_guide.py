@@ -56,6 +56,17 @@ def build_branding_guide(root, dist, production):
         raise ValueError('Check search form attribution paths')
     (company / 'lead-flow.js').write_text(flow.replace('/ads/branding-search/', '/ads/branding-company/'))
 
+    consulting = dist / 'ads' / 'branding-consulting'
+    consulting.mkdir(parents=True, exist_ok=True)
+    html = (ad_source / 'consulting.html').read_text()
+    if not production:
+        html = re.sub(r'<script>\(function\(w,d,s,l,i\).*?</script>', '', html, flags=re.S)
+    (consulting / 'index.html').write_text(html)
+    flow = (ad_source / 'lead-flow.js').read_text()
+    if flow.count('/ads/branding-search/') != 1:
+        raise ValueError('Check search form attribution paths')
+    (consulting / 'lead-flow.js').write_text(flow.replace('/ads/branding-search/', '/ads/branding-consulting/'))
+
     # Keep the canonical corporate pages untouched. Only ad copies have the PDF shortcut.
     shortcut = """<style>
     body{padding-bottom:calc(80px + env(safe-area-inset-bottom))}
