@@ -90,7 +90,7 @@ def build_branding_guide(root, dist, production):
     })();
     </script>"""
     for slug, original in [('cases','case_study'), ('flow','branding/approrach'),
-                           ('services','branding'), ('strengths','overview/what_we_do')]:
+                           ('services','branding'), ('strengths','overview/what_we_do'), ('about','overview')]:
         dest = company / slug
         dest.mkdir(exist_ok=True)
         page = (dist / original / 'index.html').read_text()
