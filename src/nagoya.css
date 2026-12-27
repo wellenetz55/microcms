@@ -1,0 +1,40 @@
+#nagoya{color:#142d3a}
+#nagoya section{padding:clamp(54px,6vw,100px) 0}
+#nagoya section:nth-child(even){background:#f4f7f8}
+#nagoya section .wrap{display:grid;grid-template-columns:33% 59%;gap:8%}
+#nagoya .n0 .wrap{grid-template-columns:52% 45%;gap:3%;align-items:center}
+#nagoya h1,#nagoya h2,#nagoya h3{margin:0;letter-spacing:-.035em;line-height:1.45;text-wrap:balance}
+#nagoya h1{font-size:clamp(42px,5vw,78px);line-height:1.22;margin-bottom:30px}
+#nagoya h2{font-size:clamp(26px,2.45vw,40px)}
+#nagoya h2:before{content:"";display:block;background:#f65b24;width:36px;height:3px;margin-bottom:20px}
+#nagoya h3{font-size:clamp(19px,1.6vw,26px)}
+#nagoya p,#nagoya li{font-size:16px;line-height:2;margin:14px 0 0}
+#nagoya p:first-child{margin:0}
+#nagoya section a{text-decoration:underline;text-underline-offset:5px;font-weight:bold}
+#nagoya section a:hover{color:#c6410b}
+#nagoya .ncta{display:inline-flex;align-items:center;gap:20px;padding:17px 22px;background:#df460e;color:white;text-decoration:none;font-size:16px;margin-top:26px}
+#nagoya .ncta:after{content:"→";font-size:21px}
+#nagoya .ncta:hover{background:#ae3508;color:white}
+#nagoya article,#nagoya .n1 li,#nagoya ol li{border-top:1px solid #cdd9dc;padding:22px 0;margin:0}
+#nagoya ul,#nagoya ol{list-style:none;margin:24px 0;padding:0;counter-reset:num}
+#nagoya ol{margin:0 0 24px}
+#nagoya ol li:before,#nagoya .n1 li:before{counter-increment:num;content:counter(num,decimal-leading-zero);color:#cf420d;margin-right:16px;font-weight:700}
+#nagoya .n1 li{font-size:19px;font-weight:bold;padding:12px 0}
+#nagoya .n3 ul{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+#nagoya .n3 li{text-align:center;background:white;border:1px solid #dae3e6;margin:0;padding:15px 4px;font-size:13px;font-weight:bold}
+#nagoya li div{height:84px;display:grid;place-items:center}
+#nagoya li span{display:block;position:relative;overflow:hidden;max-width:100%}
+#nagoya li img{position:absolute;max-width:none;height:auto}
+#nagoya .n7{background:#112834;color:white;text-align:center}
+#nagoya .n7 .wrap{display:block}
+#nagoya .n7 p{font-size:clamp(23px,3vw,46px);font-weight:bold}
+@media(max-width:900px){
+#nagoya section .wrap{display:block}
+#nagoya h2{margin-bottom:32px}
+#nagoya .n0{position:relative;padding-top:40px}
+#nagoya svg{display:block;width:65%;margin:20px auto 0}
+#nagoya h1{font-size:clamp(34px,9.7vw,60px)}
+#nagoya .ncta{font-size:15px;padding:14px 16px;gap:12px}
+}
+@media(max-width:620px){#nagoya .n3 ul{grid-template-columns:1fr}#nagoya .breadcrumbs{font-size:11px;gap:5px;flex-wrap:wrap}#nagoya .n1 li{font-size:16px}}
+#nagoya .n1 h2{font-size:clamp(22px,2.15vw,34px)}

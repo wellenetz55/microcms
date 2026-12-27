@@ -726,5 +726,11 @@
     "type": "WebPage",
     "service": true,
     "image_alt": "Wellenetz App Factory／Generic App"
+  },
+  "/branding/nagoya/": {
+    "title": "名古屋のブランディング会社｜東海の企業を支援するベレネッツ",
+    "description": "名古屋・錦に拠点を置くブランディング会社ベレネッツ。東海エリアの上場企業をはじめ、企業の「伝わっていない価値」を見つけ、戦略から制作・改善まで支援します。ご相談は代表が対応します。",
+    "image": "/assets/hero.jpg",
+    "type": "WebPage"
   }
 }
