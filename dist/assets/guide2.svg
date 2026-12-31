@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 528" role="img" aria-label="決め手と悩みの2問で、合う会社が分かれる" font-family="Helvetica Neue,Arial,Hiragino Kaku Gothic ProN,Yu Gothic,Meiryo,sans-serif" font-size="13" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <marker id="choose-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#85959c"/></marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#142d3a">決め手と悩みの2問で、合う会社が分かれる</text>
+  <g fill="none" stroke="#85959c" stroke-width="1.25">
+    <path d="M380 104V128H150V432" marker-end="url(#choose-arrow)"/>
+    <path d="M380 104V128H560V172" marker-end="url(#choose-arrow)"/>
+    <path d="M410 196H250V432" marker-end="url(#choose-arrow)"/>
+    <path d="M560 220V252" marker-end="url(#choose-arrow)"/>
+    <path d="M560 400V432" marker-end="url(#choose-arrow)"/>
+  </g>
+  <rect x="230" y="56" width="300" height="48" rx="8" fill="none" stroke="#85959c" stroke-width="1.25"/>
+  <text x="380" y="85" text-anchor="middle" font-weight="600" fill="#142d3a">お客様は、何を決め手に選びますか</text>
+  <rect x="410" y="172" width="300" height="48" rx="8" fill="none" stroke="#85959c" stroke-width="1.25"/>
+  <text x="560" y="201" text-anchor="middle" font-weight="600" fill="#142d3a">いま、いちばんの悩みはどちらですか</text>
+  <text x="162" y="152" font-size="11.5" fill="#495e69">雰囲気・体験・憧れ</text>
+  <text x="572" y="152" font-size="11.5" fill="#495e69">根拠・比較・社内の合意</text>
+  <text x="262" y="186" font-size="11.5" fill="#495e69">見た目に統一感がない</text>
+  <rect x="400" y="252" width="320" height="148" rx="8" fill="none" stroke="#85959c" stroke-width="1.25"/>
+  <text x="416" y="276" font-weight="600" fill="#142d3a">ひとつでも当てはまる</text>
+  <text x="416" y="298" font-size="11.5" fill="#495e69">・価格で比べられてしまう</text>
+  <text x="416" y="316" font-size="11.5" fill="#495e69">・有名な会社に知名度で負けている</text>
+  <text x="416" y="334" font-size="11.5" fill="#495e69">・多くの事業があることを理解されていない</text>
+  <text x="416" y="352" font-size="11.5" fill="#495e69">・単一の事業だけスポットライトが当たっている</text>
+  <text x="416" y="370" font-size="11.5" fill="#495e69">・新サービス・新商品の認知が高まらない</text>
+  <text x="416" y="388" font-size="11.5" fill="#495e69">・営業戦略でしか顧客を獲得できない</text>
+  <rect x="44" y="432" width="292" height="72" rx="8" fill="none" stroke="#85959c" stroke-width="1.25"/>
+  <text x="60" y="456" font-weight="600" fill="#142d3a">世界観で選ばれるブランディング</text>
+  <text x="60" y="474" font-size="11.5" fill="#495e69">世界観や体験が価値を決める事業に</text>
+  <text x="60" y="490" font-size="11.5" fill="#495e69">商業施設・ホテル・店舗・商品など</text>
+  <rect x="414" y="432" width="292" height="72" rx="8" fill="#df501e" fill-opacity="0.12" stroke="#df501e" stroke-width="2"/>
+  <text x="430" y="456" font-weight="600" fill="#142d3a">ベレネッツ</text>
+  <text x="430" y="474" font-size="11.5" fill="#495e69">裏づけと集客が要る事業に</text>
+  <text x="430" y="490" font-size="11.5" fill="#495e69">製造業・インフラ・BtoBなど</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 408" role="img" aria-label="出発点は同じコンセプト設計。行き先は世界観か、行動か" font-family="Helvetica Neue,Arial,Hiragino Kaku Gothic ProN,Yu Gothic,Meiryo,sans-serif" font-size="13" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <marker id="fork-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#85959c"/></marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="600" fill="#142d3a">出発点は同じ。行き先は、世界観か、行動か。</text>
+  <rect x="280" y="52" width="200" height="44" rx="8" fill="none" stroke="#85959c" stroke-width="1.25"/>
+  <text x="380" y="79" text-anchor="middle" font-weight="600" fill="#142d3a">コンセプト設計</text>
+  <g fill="none" stroke="#85959c" stroke-width="1.25">
+    <path d="M380 96V120H200V160" marker-end="url(#fork-arrow)"/>
+    <path d="M380 96V120H560V160" marker-end="url(#fork-arrow)"/>
+    <path d="M200 216V244" marker-end="url(#fork-arrow)"/>
+    <path d="M200 300V328" marker-end="url(#fork-arrow)"/>
+    <path d="M560 216V244" marker-end="url(#fork-arrow)"/>
+    <path d="M560 300V328" marker-end="url(#fork-arrow)"/>
+  </g>
+  <text x="212" y="146" font-weight="600" fill="#495e69">世界観で選ばれるブランディング</text>
+  <text x="572" y="146" font-weight="600" fill="#142d3a">ベレネッツ</text>
+  <g>
+    <rect x="52" y="160" width="296" height="56" rx="8" fill="none" stroke="#85959c" stroke-width="1.25"/>
+    <text x="68" y="184" font-weight="600" fill="#142d3a">世界観を統一する</text>
+    <text x="68" y="202" font-size="11.5" fill="#495e69">すべての顧客接点の基準をつくる</text>
+    <rect x="52" y="244" width="296" height="56" rx="8" fill="none" stroke="#85959c" stroke-width="1.25"/>
+    <text x="68" y="268" font-weight="600" fill="#142d3a">形に落とし込む</text>
+    <text x="68" y="286" font-size="11.5" fill="#495e69">デザイン・空間・体験へ</text>
+    <rect x="52" y="328" width="296" height="56" rx="8" fill="none" stroke="#85959c" stroke-width="1.25"/>
+    <text x="68" y="352" font-weight="600" fill="#142d3a">印象と愛着が広がる</text>
+    <text x="68" y="370" font-size="11.5" fill="#495e69">選ばれ続ける状態へ</text>
+  </g>
+  <g>
+    <rect x="412" y="160" width="296" height="56" rx="8" fill="#df501e" fill-opacity="0.12" stroke="#df501e" stroke-width="2"/>
+    <text x="428" y="184" font-weight="600" fill="#142d3a">選ばれる理由を言葉にする</text>
+    <text x="428" y="202" font-size="11.5" fill="#495e69">提供価値・体験価値・根拠をそろえる</text>
+    <rect x="412" y="244" width="296" height="56" rx="8" fill="#df501e" fill-opacity="0.12" stroke="#df501e" stroke-width="2"/>
+    <text x="428" y="268" font-weight="600" fill="#142d3a">選ばれる仕組みをつくる</text>
+    <text x="428" y="286" font-size="11.5" fill="#495e69">同じ言葉を営業・Web・採用へ</text>
+    <rect x="412" y="328" width="296" height="56" rx="8" fill="#df501e" fill-opacity="0.12" stroke="#df501e" stroke-width="2"/>
+    <text x="428" y="352" font-weight="600" fill="#142d3a">問い合わせ・相談が生まれる</text>
+    <text x="428" y="370" font-size="11.5" fill="#495e69">行動で確かめ、改善を続ける</text>
+  </g>
+</svg>

@@ -1,0 +1,46 @@
+.guide{--gap:clamp(52px,7vw,112px);line-height:1.95}
+.guide .wrap{max-width:1340px}
+.guide p{margin:0;max-width:52em;font-size:clamp(15px,1.2vw,18px)}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;margin:3.5vw 0}
+.intro img{width:100%;height:100%;min-height:370px;object-fit:cover;object-position:60% center}
+.guide h1,.guide h2,.guide h3{margin:0 0 24px;letter-spacing:-.035em;line-height:1.45;font-weight:700}
+.guide h1{font-size:min(4vw,54px);line-height:1.32}
+.guide em,.guide small,.jump a:after{color:var(--accent);font-style:normal}
+.guide .eyebrow{margin:0 0 18px}
+.jump{display:flex;border-block:1px solid var(--line);padding:20px 0}
+.jump a{flex:1;text-align:center;font-weight:bold}
+.jump a+a{border-left:1px solid var(--line)}
+.jump a:after{content:'↓';margin-left:1em}
+.jump a:hover,.guide #contact nav a:hover{color:var(--accent)}
+.guide .note{margin:18px 0 4vw;font-size:13px;color:var(--muted);max-width:none}
+.guide section{padding:var(--gap) 0}
+.guide section:nth-of-type(odd){background:var(--soft)}
+.guide h2{font-size:clamp(26px,3vw,43px);word-break:keep-all;overflow-wrap:anywhere}
+.guide figure{background:white;margin:40px 0 0;padding:2vw}
+.guide figure img{width:100%;max-width:1020px;display:block;margin:auto}
+.vertical{display:none}
+.guide table{width:100%;border-collapse:collapse;line-height:1.75;margin-top:42px}
+.guide th,.guide td{text-align:left;padding:22px 2%;border-bottom:1px solid var(--line);width:38%}
+.guide th:first-child{width:24%}
+.guide thead{background:var(--ink);color:white}
+.guide thead th:last-child,.guide .consult{background:var(--accent);color:white}
+.guide td:last-child{background:#fff5ef;font-weight:bold}
+.guide small{font-size:14px;font-weight:bold;letter-spacing:.06em;margin-right:16px}
+.guide .end{font-weight:bold;margin-top:30px}
+.choices{display:grid;grid-template-columns:1fr 1.25fr;gap:24px;margin-top:24px}
+.choices article{background:white;padding:clamp(20px,3vw,48px);border-top:3px solid var(--muted)}
+.choices article+article{border-color:var(--accent)}
+.choices ul{padding:0 0 0 1.3em;margin:0}
+.choices li{margin:9px 0}
+.choices article+article li::marker{color:var(--accent)}
+.guide h3{font-size:clamp(19px,1.65vw,25px);margin-bottom:12px}
+.points{margin-top:38px}
+.points article{display:flex;border-top:1px solid var(--line);padding:32px 0}
+.points small{font-size:clamp(20px,3vw,40px);line-height:1.25;width:9%;flex-shrink:0}
+.guide #contact{background:#1b3947;color:white;text-align:center}
+#contact p{margin:auto;max-width:37em}
+.guide .consult{display:inline-block;margin:34px 0;padding:17px 34px;font-weight:bold}
+.guide .consult:hover{background:#ba4118}
+.guide #contact nav{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;font-size:14px}
+@media(max-width:950px){.intro{display:flex;flex-direction:column;align-items:stretch;gap:24px;margin:34px 0}.intro img{min-height:0;height:32vw}.guide h1{font-size:clamp(26px,7.8vw,48px)}.guide th,.guide td{padding:16px 12px}.choices{grid-template-columns:1fr}.jump{font-size:14px}}
+@media(max-width:760px){.guide figure img,.guide thead{display:none}.guide figure{padding:18px;margin-top:24px}.vertical{display:block;text-align:center;font-size:14px}.vertical strong,.vertical b{display:block;font-size:16px}.vertical article{background:var(--soft);padding:18px 8px;margin-top:16px}.vertical article+article{background:#fff5ef}.vertical hr{border:0;border-top:1px solid #eacbbd;margin:16px}.jump,.jump a,.guide table,.guide tbody,.guide tr,.guide td,.guide th{display:block}.jump{padding:0}.jump a{text-align:left;padding:12px 0}.jump a+a{border:0;border-top:1px solid var(--line)}.jump a:after{float:right}.guide .note{margin-bottom:36px}.guide th:first-child,.guide td{width:100%;font-size:15px}.guide tbody th{background:var(--ink);color:white}.guide tbody small{color:#ffa678}.guide td:before{content:attr(data-title);display:block;color:var(--muted);font-size:12px;font-weight:bold;margin-bottom:4px}.guide td:last-child:before{color:#b13e14}.guide tr{margin-bottom:18px}.guide #contact nav{flex-direction:column;gap:10px}.guide h2{word-break:normal;text-wrap:balance}.intro img{height:48vw}.guide .breadcrumbs{font-size:11px}.points article{padding:24px 0}.guide .consult{padding:16px 20px}}

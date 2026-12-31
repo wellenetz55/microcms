@@ -13,7 +13,7 @@ NAV = [
   (BUSINESS, '事業開発', BUSINESS_MENU_LINKS),
  ], [('/wellenetz-menu/','課題からサービスを探す'),('/branding/approrach/','プロジェクトの進め方')]),
  ('/overview/', '会社情報', 'COMPANY', [
-  ('/overview/','会社概要',[]),('/overview/message/','代表メッセージ',[]),('/overview/history/','沿革',[]),('/overview/access/','拠点・アクセス',[]),
+  ('/overview/','会社概要',[]),('/overview/difference/','ブランディング会社の選び方',[]),('/overview/message/','代表メッセージ',[]),('/overview/history/','沿革',[]),('/overview/access/','拠点・アクセス',[]),
  ], []),
  ('/overview/what_we_do/', '私たちの強み', 'WHY WELLENETZ', [
   ('/overview/what_we_do/','私たちの強み',[]),
