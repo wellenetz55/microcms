@@ -11,7 +11,7 @@ NAV = [
   ('/marketing/', 'マーケティング', MARKETING_LINKS),
   ('/creative/', 'クリエイティブ制作', []),
   (BUSINESS, '事業開発', BUSINESS_MENU_LINKS),
- ], [('/wellenetz-menu/','課題からサービスを探す'),('/branding/approrach/','プロジェクトの進め方')]),
+ ], [('/wellenetz-menu/','課題からサービスを探す'),('/branding/approrach/','プロジェクトの進め方'),('/overview/difference/','ブランディング会社の違い')]),
  ('/overview/', '会社情報', 'COMPANY', [
   ('/overview/','会社概要',[]),('/overview/difference/','ブランディング会社の選び方',[]),('/overview/message/','代表メッセージ',[]),('/overview/history/','沿革',[]),('/overview/access/','拠点・アクセス',[]),
  ], []),
